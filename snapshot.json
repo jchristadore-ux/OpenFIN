@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-12T21:31:06.764638-05:00",
-  "today": "2026-12-12",
+  "generated_at": "2026-12-13T03:55:51.428924-05:00",
+  "today": "2026-12-13",
   "balance": "3598.18",
   "balance_is_fresh": false,
   "balance_entered_at": null,
-  "end_of_day": "3019.91",
-  "end_of_week": "2610.05",
-  "end_of_month": "-1262.48",
+  "end_of_day": "3188.32",
+  "end_of_week": "3188.32",
+  "end_of_month": "-684.21",
   "week_end": "2026-12-13",
-  "minimum_balance": "-2949.62",
+  "minimum_balance": "-2371.35",
   "minimum_date": "2027-01-27",
-  "shortfall": "2949.62",
+  "shortfall": "2371.35",
   "allowance": "0.00",
   "discretionary": {
-    "safe": "-1262.48",
+    "safe": "-684.21",
     "explain": [
       [
         "Balance now",
@@ -25,66 +25,50 @@
       ],
       [
         "Bills over the next 30 days",
-        "-11614.57"
+        "-13229.05"
       ],
       [
-        "Where that ends up, 10 Jan",
-        "1374.39"
+        "Where that ends up, 11 Jan",
+        "-240.09"
       ],
       [
         "Lowest point along the way, 29 Dec",
-        "-1262.48"
+        "-684.21"
       ],
       [
         "Available to spend",
-        "-1262.48"
+        "-684.21"
       ]
     ],
-    "headroom": "-1262.48",
+    "headroom": "-684.21",
     "headroom_day": "2026-12-29",
-    "per_day": "-70.14",
+    "per_day": "-40.25",
     "per_day_day": "2026-12-29",
     "window_days": 30,
-    "window_end": "2027-01-10",
+    "window_end": "2027-01-11",
     "components": {
       "balance": "3598.18",
-      "window_end": "2027-01-10"
+      "window_end": "2027-01-11"
     }
   },
   "today_bills": [
     {
-      "name": "Hanover Auto",
-      "amount": "513.27",
+      "name": "Groceries",
+      "amount": "319.09",
       "tier": 2,
       "autopay": false,
       "deferred": false
     },
     {
-      "name": "Comenity",
-      "amount": "65.00",
-      "tier": 3,
+      "name": "Fuel",
+      "amount": "90.77",
+      "tier": 2,
       "autopay": false,
       "deferred": false
     }
   ],
   "today_income": [],
   "this_week": [
-    {
-      "date": "2026-12-12",
-      "name": "Hanover Auto",
-      "amount": "513.27",
-      "direction": "out",
-      "tier": 2,
-      "deferred": false
-    },
-    {
-      "date": "2026-12-12",
-      "name": "Comenity",
-      "amount": "65.00",
-      "direction": "out",
-      "tier": 3,
-      "deferred": false
-    },
     {
       "date": "2026-12-13",
       "name": "Groceries",
@@ -176,302 +160,305 @@
   ],
   "curve": [
     {
-      "date": "2026-12-12",
-      "closing": "3019.91"
-    },
-    {
       "date": "2026-12-13",
-      "closing": "2610.05"
+      "closing": "3188.32"
     },
     {
       "date": "2026-12-14",
-      "closing": "708.43"
+      "closing": "1286.70"
     },
     {
       "date": "2026-12-15",
-      "closing": "147.43"
+      "closing": "725.70"
     },
     {
       "date": "2026-12-16",
-      "closing": "147.43"
+      "closing": "725.70"
     },
     {
       "date": "2026-12-17",
-      "closing": "-151.57"
+      "closing": "426.70"
     },
     {
       "date": "2026-12-18",
-      "closing": "3016.63"
+      "closing": "3594.90"
     },
     {
       "date": "2026-12-19",
-      "closing": "1926.10"
+      "closing": "2504.37"
     },
     {
       "date": "2026-12-20",
-      "closing": "1516.24"
+      "closing": "2094.51"
     },
     {
       "date": "2026-12-21",
-      "closing": "1516.24"
+      "closing": "2094.51"
     },
     {
       "date": "2026-12-22",
-      "closing": "1428.24"
+      "closing": "2006.51"
     },
     {
       "date": "2026-12-23",
-      "closing": "1406.93"
+      "closing": "1985.20"
     },
     {
       "date": "2026-12-24",
-      "closing": "326.67"
+      "closing": "904.94"
     },
     {
       "date": "2026-12-25",
-      "closing": "1195.67"
+      "closing": "1773.94"
     },
     {
       "date": "2026-12-26",
-      "closing": "1195.67"
+      "closing": "1773.94"
     },
     {
       "date": "2026-12-27",
-      "closing": "701.03"
+      "closing": "1279.30"
     },
     {
       "date": "2026-12-28",
-      "closing": "-1100.59"
+      "closing": "-522.32"
     },
     {
       "date": "2026-12-29",
-      "closing": "-1262.48"
+      "closing": "-684.21"
     },
     {
       "date": "2026-12-30",
-      "closing": "-1262.48"
+      "closing": "-684.21"
     },
     {
       "date": "2026-12-31",
-      "closing": "-1262.48"
+      "closing": "-684.21"
     },
     {
       "date": "2027-01-01",
-      "closing": "2563.91"
+      "closing": "3142.18"
     },
     {
       "date": "2027-01-02",
-      "closing": "2563.91"
+      "closing": "3142.18"
     },
     {
       "date": "2027-01-03",
-      "closing": "1974.49"
+      "closing": "2552.76"
     },
     {
       "date": "2027-01-04",
-      "closing": "1630.79"
+      "closing": "2209.06"
     },
     {
       "date": "2027-01-05",
-      "closing": "1630.79"
+      "closing": "2209.06"
     },
     {
       "date": "2027-01-06",
-      "closing": "1242.55"
+      "closing": "1820.82"
     },
     {
       "date": "2027-01-07",
-      "closing": "1065.25"
+      "closing": "1643.52"
     },
     {
       "date": "2027-01-08",
-      "closing": "1784.25"
+      "closing": "2362.52"
     },
     {
       "date": "2027-01-09",
-      "closing": "1784.25"
+      "closing": "2362.52"
     },
     {
       "date": "2027-01-10",
-      "closing": "1374.39"
+      "closing": "1952.66"
     },
     {
       "date": "2027-01-11",
-      "closing": "-818.36"
+      "closing": "-240.09"
     },
     {
       "date": "2027-01-12",
-      "closing": "-1914.13"
+      "closing": "-1335.86"
     },
     {
       "date": "2027-01-13",
-      "closing": "-1914.13"
+      "closing": "-1335.86"
     },
     {
       "date": "2027-01-14",
-      "closing": "-2014.13"
+      "closing": "-1435.86"
     },
     {
       "date": "2027-01-15",
-      "closing": "1251.26"
+      "closing": "1829.53"
     },
     {
       "date": "2027-01-16",
-      "closing": "1251.26"
+      "closing": "1829.53"
     },
     {
       "date": "2027-01-17",
-      "closing": "542.40"
+      "closing": "1120.67"
     },
     {
       "date": "2027-01-18",
-      "closing": "-115.79"
+      "closing": "462.48"
     },
     {
       "date": "2027-01-19",
-      "closing": "-332.79"
+      "closing": "245.48"
     },
     {
       "date": "2027-01-20",
-      "closing": "-332.79"
+      "closing": "245.48"
     },
     {
       "date": "2027-01-21",
-      "closing": "-332.79"
+      "closing": "245.48"
     },
     {
       "date": "2027-01-22",
-      "closing": "448.21"
+      "closing": "1026.48"
     },
     {
       "date": "2027-01-23",
-      "closing": "426.90"
+      "closing": "1005.17"
     },
     {
       "date": "2027-01-24",
-      "closing": "-1063.22"
+      "closing": "-484.95"
     },
     {
       "date": "2027-01-25",
-      "closing": "-2864.84"
+      "closing": "-2286.57"
     },
     {
       "date": "2027-01-26",
-      "closing": "-2864.84"
+      "closing": "-2286.57"
     },
     {
       "date": "2027-01-27",
-      "closing": "-2949.62"
+      "closing": "-2371.35"
     },
     {
       "date": "2027-01-28",
-      "closing": "-2949.62"
+      "closing": "-2371.35"
     },
     {
       "date": "2027-01-29",
-      "closing": "714.88"
+      "closing": "1293.15"
     },
     {
       "date": "2027-01-30",
-      "closing": "714.88"
+      "closing": "1293.15"
     },
     {
       "date": "2027-01-31",
-      "closing": "305.02"
+      "closing": "883.29"
     },
     {
       "date": "2027-02-01",
-      "closing": "305.02"
+      "closing": "883.29"
     },
     {
       "date": "2027-02-02",
-      "closing": "305.02"
+      "closing": "883.29"
     },
     {
       "date": "2027-02-03",
-      "closing": "126.74"
+      "closing": "705.01"
     },
     {
       "date": "2027-02-04",
-      "closing": "-216.96"
+      "closing": "361.31"
     },
     {
       "date": "2027-02-05",
-      "closing": "652.04"
+      "closing": "1230.31"
     },
     {
       "date": "2027-02-06",
-      "closing": "263.80"
+      "closing": "842.07"
     },
     {
       "date": "2027-02-07",
-      "closing": "-146.06"
+      "closing": "432.21"
     },
     {
       "date": "2027-02-08",
-      "closing": "-2097.68"
+      "closing": "-1519.41"
     },
     {
       "date": "2027-02-09",
-      "closing": "-2097.68"
+      "closing": "-1519.41"
+    },
+    {
+      "date": "2027-02-10",
+      "closing": "-1519.41"
     }
   ],
   "risks": [
-    {
-      "id": "negative_balance:2026-12-17",
-      "type": "negative_balance",
-      "severity": "critical",
-      "title": "Balance goes negative Thu 17 Dec",
-      "detail": "Projected -$151.57 on Thu 17 Dec. Lowest point is -$2,949.62 on Wed 27 Jan.",
-      "amount": "2949.62",
-      "when": "2026-12-17"
-    },
     {
       "id": "secured_payment:mortgage:2026-12-28",
       "type": "secured_payment",
       "severity": "critical",
       "title": "Mortgage may not clear",
-      "detail": "Mortgage of $1,801.62 is due Mon 28 Dec with only $701.03 available that day.",
-      "amount": "1100.59",
+      "detail": "Mortgage of $1,801.62 is due Mon 28 Dec with only $1,279.30 available that day.",
+      "amount": "522.32",
       "when": "2026-12-28"
     },
     {
-      "id": "secured_payment:car-payment:2027-01-24",
-      "type": "secured_payment",
+      "id": "negative_balance:2026-12-28",
+      "type": "negative_balance",
       "severity": "critical",
-      "title": "Kia may not clear",
-      "detail": "Kia of $742.65 is due Sun 24 Jan with only $426.90 available that day.",
-      "amount": "315.75",
-      "when": "2027-01-24"
+      "title": "Balance goes negative Mon 28 Dec",
+      "detail": "Projected -$522.32 on Mon 28 Dec. Lowest point is -$2,371.35 on Wed 27 Jan.",
+      "amount": "2371.35",
+      "when": "2026-12-28"
     },
     {
       "id": "large_payment:mortgage:2026-12-28",
       "type": "large_payment",
       "severity": "high",
       "title": "Mortgage $1,801.62 may be short",
-      "detail": "Mortgage of $1,801.62 is due Mon 28 Dec against a projected opening balance of $701.03.",
-      "amount": "1100.59",
+      "detail": "Mortgage of $1,801.62 is due Mon 28 Dec against a projected opening balance of $1,279.30.",
+      "amount": "522.32",
       "when": "2026-12-28"
     },
     {
       "id": "discretionary:2026-12-29",
       "type": "discretionary",
       "severity": "medium",
-      "title": "Nothing available to spend: -$1,262.48",
-      "detail": "Over the next 30 days the balance reaches -$1,262.48 on Tue 29 Dec. That is bills and income only — no everyday spending is counted in it, so anything spent makes it worse by that much.",
-      "amount": "1262.48",
+      "title": "Nothing available to spend: -$684.21",
+      "detail": "Over the next 30 days the balance reaches -$684.21 on Tue 29 Dec. That is bills and income only — no everyday spending is counted in it, so anything spent makes it worse by that much.",
+      "amount": "684.21",
       "when": "2026-12-29"
     }
   ],
   "plan": {
-    "summary": "Deferring Home Depot $100.00, Loew & Patel braces $400.00, Capital One CC $163.00, Chase CC Amazon $136.00, Comenity $65.00 frees $864.00, which is short of the $2,949.62 needed by 17 Dec.",
-    "shortfall": "2949.62",
-    "problem_day": "2026-12-17",
+    "summary": "Deferring Lowes $126.00, Home Depot $100.00, Netflix $21.31, Loew & Patel braces $400.00, Capital One CC $163.00, Chase CC Amazon $136.00, Chase CC United $88.00, Barclay Old Navy $84.78, Comcast $138.93 frees $1,258.02, which is short of the $2,371.35 needed by 28 Dec.",
+    "shortfall": "2371.35",
+    "problem_day": "2026-12-28",
     "candidates": [
+      {
+        "name": "Lowes",
+        "amount": "126.00",
+        "date": "2026-12-18",
+        "tier": 5
+      },
       {
         "name": "Home Depot",
         "amount": "100.00",
         "date": "2026-12-14",
+        "tier": 5
+      },
+      {
+        "name": "Netflix",
+        "amount": "21.31",
+        "date": "2026-12-23",
         "tier": 5
       },
       {
@@ -493,37 +480,27 @@
         "tier": 3
       },
       {
-        "name": "Comenity",
-        "amount": "65.00",
-        "date": "2026-12-12",
+        "name": "Chase CC United",
+        "amount": "88.00",
+        "date": "2026-12-22",
         "tier": 3
+      },
+      {
+        "name": "Barclay Old Navy",
+        "amount": "84.78",
+        "date": "2026-12-27",
+        "tier": 3
+      },
+      {
+        "name": "Comcast",
+        "amount": "138.93",
+        "date": "2026-12-18",
+        "tier": 2
       }
     ],
     "covered": false
   },
   "deferral_window": [
-    {
-      "id": "auto-insurance",
-      "name": "Hanover Auto",
-      "date": "2026-12-12",
-      "amount": "513.27",
-      "tier": 2,
-      "deferrable": false,
-      "secured": false,
-      "deferred": false,
-      "in_week": true
-    },
-    {
-      "id": "comenity",
-      "name": "Comenity",
-      "date": "2026-12-12",
-      "amount": "65.00",
-      "tier": 3,
-      "deferrable": true,
-      "secured": false,
-      "deferred": false,
-      "in_week": true
-    },
     {
       "id": "groceries",
       "name": "Groceries",
@@ -792,34 +769,6 @@
   "deferred_total": "0.00",
   "lookahead_days": 14,
   "bills": [
-    {
-      "id": "comenity",
-      "name": "Comenity",
-      "amount": "50.00",
-      "due_day": 12,
-      "frequency": "monthly",
-      "next_date": "2026-12-12",
-      "tier": 3,
-      "active": true,
-      "variable": true,
-      "needs_review": true,
-      "source": "statement",
-      "note": "Irregular: 12/16, 02/03, 03/13, 05/05, 06/12, amounts $40.00-$65.00. Not on the household sheet."
-    },
-    {
-      "id": "auto-insurance",
-      "name": "Hanover Auto",
-      "amount": "513.27",
-      "due_day": 12,
-      "frequency": "monthly",
-      "next_date": "2026-12-12",
-      "tier": 2,
-      "active": true,
-      "variable": false,
-      "needs_review": false,
-      "source": "statement",
-      "note": "Amount corrected from $750.00, due day from 9 to 12."
-    },
     {
       "id": "fuel",
       "name": "Fuel",
@@ -1239,6 +1188,34 @@
       "needs_review": false,
       "source": "statement",
       "note": ""
+    },
+    {
+      "id": "comenity",
+      "name": "Comenity",
+      "amount": "50.00",
+      "due_day": 12,
+      "frequency": "monthly",
+      "next_date": "2027-01-12",
+      "tier": 3,
+      "active": true,
+      "variable": true,
+      "needs_review": true,
+      "source": "statement",
+      "note": "Irregular: 12/16, 02/03, 03/13, 05/05, 06/12, amounts $40.00-$65.00. Not on the household sheet."
+    },
+    {
+      "id": "auto-insurance",
+      "name": "Hanover Auto",
+      "amount": "513.27",
+      "due_day": 12,
+      "frequency": "monthly",
+      "next_date": "2027-01-12",
+      "tier": 2,
+      "active": true,
+      "variable": false,
+      "needs_review": false,
+      "source": "statement",
+      "note": "Amount corrected from $750.00, due day from 9 to 12."
     },
     {
       "id": "lacrosse-2627-inst-2",
