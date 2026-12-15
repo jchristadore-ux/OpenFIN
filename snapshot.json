@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-14T04:14:53.295692-05:00",
-  "today": "2026-12-14",
+  "generated_at": "2026-12-15T03:11:56.566982-05:00",
+  "today": "2026-12-15",
   "balance": "3598.18",
   "balance_is_fresh": false,
   "balance_entered_at": null,
-  "end_of_day": "1696.56",
-  "end_of_week": "2504.37",
-  "end_of_month": "-274.35",
+  "end_of_day": "3037.18",
+  "end_of_week": "4405.99",
+  "end_of_month": "1627.27",
   "week_end": "2026-12-20",
-  "minimum_balance": "-1961.49",
+  "minimum_balance": "-59.87",
   "minimum_date": "2027-01-27",
-  "shortfall": "1961.49",
+  "shortfall": "59.87",
   "allowance": "0.00",
   "discretionary": {
-    "safe": "-926.00",
+    "safe": "975.62",
     "explain": [
       [
         "Balance now",
@@ -25,66 +25,50 @@
       ],
       [
         "Bills over the next 30 days",
-        "-13914.96"
+        "-12013.34"
       ],
       [
-        "Where that ends up, 12 Jan",
-        "-926.00"
+        "Where that ends up, 13 Jan",
+        "975.62"
       ],
       [
         "Lowest point along the way, 12 Jan",
-        "-926.00"
+        "975.62"
       ],
       [
         "Available to spend",
-        "-926.00"
+        "975.62"
       ]
     ],
-    "headroom": "-926.00",
+    "headroom": "975.62",
     "headroom_day": "2027-01-12",
-    "per_day": "-30.87",
-    "per_day_day": "2027-01-12",
+    "per_day": "32.52",
+    "per_day_day": "2027-01-13",
     "window_days": 30,
-    "window_end": "2027-01-12",
+    "window_end": "2027-01-13",
     "components": {
       "balance": "3598.18",
-      "window_end": "2027-01-12"
+      "window_end": "2027-01-13"
     }
   },
   "today_bills": [
     {
-      "name": "Mortgage",
-      "amount": "1801.62",
-      "tier": 1,
+      "name": "Loew & Patel braces",
+      "amount": "400.00",
+      "tier": 4,
       "autopay": false,
       "deferred": false
     },
     {
-      "name": "Home Depot",
-      "amount": "100.00",
-      "tier": 5,
+      "name": "Upstart debt consol",
+      "amount": "161.00",
+      "tier": 3,
       "autopay": true,
       "deferred": false
     }
   ],
   "today_income": [],
   "this_week": [
-    {
-      "date": "2026-12-14",
-      "name": "Mortgage",
-      "amount": "1801.62",
-      "direction": "out",
-      "tier": 1,
-      "deferred": false
-    },
-    {
-      "date": "2026-12-14",
-      "name": "Home Depot",
-      "amount": "100.00",
-      "direction": "out",
-      "tier": 5,
-      "deferred": false
-    },
     {
       "date": "2026-12-15",
       "name": "Loew & Patel braces",
@@ -280,369 +264,272 @@
   ],
   "curve": [
     {
-      "date": "2026-12-14",
-      "closing": "1696.56"
-    },
-    {
       "date": "2026-12-15",
-      "closing": "1135.56"
+      "closing": "3037.18"
     },
     {
       "date": "2026-12-16",
-      "closing": "1135.56"
+      "closing": "3037.18"
     },
     {
       "date": "2026-12-17",
-      "closing": "836.56"
+      "closing": "2738.18"
     },
     {
       "date": "2026-12-18",
-      "closing": "4004.76"
+      "closing": "5906.38"
     },
     {
       "date": "2026-12-19",
-      "closing": "2914.23"
+      "closing": "4815.85"
     },
     {
       "date": "2026-12-20",
-      "closing": "2504.37"
+      "closing": "4405.99"
     },
     {
       "date": "2026-12-21",
-      "closing": "2504.37"
+      "closing": "4405.99"
     },
     {
       "date": "2026-12-22",
-      "closing": "2416.37"
+      "closing": "4317.99"
     },
     {
       "date": "2026-12-23",
-      "closing": "2395.06"
+      "closing": "4296.68"
     },
     {
       "date": "2026-12-24",
-      "closing": "1314.80"
+      "closing": "3216.42"
     },
     {
       "date": "2026-12-25",
-      "closing": "2183.80"
+      "closing": "4085.42"
     },
     {
       "date": "2026-12-26",
-      "closing": "2183.80"
+      "closing": "4085.42"
     },
     {
       "date": "2026-12-27",
-      "closing": "1689.16"
+      "closing": "3590.78"
     },
     {
       "date": "2026-12-28",
-      "closing": "-112.46"
+      "closing": "1789.16"
     },
     {
       "date": "2026-12-29",
-      "closing": "-274.35"
+      "closing": "1627.27"
     },
     {
       "date": "2026-12-30",
-      "closing": "-274.35"
+      "closing": "1627.27"
     },
     {
       "date": "2026-12-31",
-      "closing": "-274.35"
+      "closing": "1627.27"
     },
     {
       "date": "2027-01-01",
-      "closing": "3552.04"
+      "closing": "5453.66"
     },
     {
       "date": "2027-01-02",
-      "closing": "3552.04"
+      "closing": "5453.66"
     },
     {
       "date": "2027-01-03",
-      "closing": "2962.62"
+      "closing": "4864.24"
     },
     {
       "date": "2027-01-04",
-      "closing": "2618.92"
+      "closing": "4520.54"
     },
     {
       "date": "2027-01-05",
-      "closing": "2618.92"
+      "closing": "4520.54"
     },
     {
       "date": "2027-01-06",
-      "closing": "2230.68"
+      "closing": "4132.30"
     },
     {
       "date": "2027-01-07",
-      "closing": "2053.38"
+      "closing": "3955.00"
     },
     {
       "date": "2027-01-08",
-      "closing": "2772.38"
+      "closing": "4674.00"
     },
     {
       "date": "2027-01-09",
-      "closing": "2772.38"
+      "closing": "4674.00"
     },
     {
       "date": "2027-01-10",
-      "closing": "2362.52"
+      "closing": "4264.14"
     },
     {
       "date": "2027-01-11",
-      "closing": "169.77"
+      "closing": "2071.39"
     },
     {
       "date": "2027-01-12",
-      "closing": "-926.00"
+      "closing": "975.62"
     },
     {
       "date": "2027-01-13",
-      "closing": "-926.00"
+      "closing": "975.62"
     },
     {
       "date": "2027-01-14",
-      "closing": "-1026.00"
+      "closing": "875.62"
     },
     {
       "date": "2027-01-15",
-      "closing": "2239.39"
+      "closing": "4141.01"
     },
     {
       "date": "2027-01-16",
-      "closing": "2239.39"
+      "closing": "4141.01"
     },
     {
       "date": "2027-01-17",
-      "closing": "1530.53"
+      "closing": "3432.15"
     },
     {
       "date": "2027-01-18",
-      "closing": "872.34"
+      "closing": "2773.96"
     },
     {
       "date": "2027-01-19",
-      "closing": "655.34"
+      "closing": "2556.96"
     },
     {
       "date": "2027-01-20",
-      "closing": "655.34"
+      "closing": "2556.96"
     },
     {
       "date": "2027-01-21",
-      "closing": "655.34"
+      "closing": "2556.96"
     },
     {
       "date": "2027-01-22",
-      "closing": "1436.34"
+      "closing": "3337.96"
     },
     {
       "date": "2027-01-23",
-      "closing": "1415.03"
+      "closing": "3316.65"
     },
     {
       "date": "2027-01-24",
-      "closing": "-75.09"
+      "closing": "1826.53"
     },
     {
       "date": "2027-01-25",
-      "closing": "-1876.71"
+      "closing": "24.91"
     },
     {
       "date": "2027-01-26",
-      "closing": "-1876.71"
+      "closing": "24.91"
     },
     {
       "date": "2027-01-27",
-      "closing": "-1961.49"
+      "closing": "-59.87"
     },
     {
       "date": "2027-01-28",
-      "closing": "-1961.49"
+      "closing": "-59.87"
     },
     {
       "date": "2027-01-29",
-      "closing": "1703.01"
+      "closing": "3604.63"
     },
     {
       "date": "2027-01-30",
-      "closing": "1703.01"
+      "closing": "3604.63"
     },
     {
       "date": "2027-01-31",
-      "closing": "1293.15"
+      "closing": "3194.77"
     },
     {
       "date": "2027-02-01",
-      "closing": "1293.15"
+      "closing": "3194.77"
     },
     {
       "date": "2027-02-02",
-      "closing": "1293.15"
+      "closing": "3194.77"
     },
     {
       "date": "2027-02-03",
-      "closing": "1114.87"
+      "closing": "3016.49"
     },
     {
       "date": "2027-02-04",
-      "closing": "771.17"
+      "closing": "2672.79"
     },
     {
       "date": "2027-02-05",
-      "closing": "1640.17"
+      "closing": "3541.79"
     },
     {
       "date": "2027-02-06",
-      "closing": "1251.93"
+      "closing": "3153.55"
     },
     {
       "date": "2027-02-07",
-      "closing": "842.07"
+      "closing": "2743.69"
     },
     {
       "date": "2027-02-08",
-      "closing": "-1109.55"
+      "closing": "792.07"
     },
     {
       "date": "2027-02-09",
-      "closing": "-1109.55"
+      "closing": "792.07"
     },
     {
       "date": "2027-02-10",
-      "closing": "-1109.55"
+      "closing": "792.07"
     },
     {
       "date": "2027-02-11",
-      "closing": "-1570.86"
+      "closing": "330.76"
+    },
+    {
+      "date": "2027-02-12",
+      "closing": "3578.88"
     }
   ],
   "risks": [
     {
-      "id": "secured_payment:mortgage:2026-12-28",
-      "type": "secured_payment",
-      "severity": "critical",
-      "title": "Mortgage may not clear",
-      "detail": "Mortgage of $1,801.62 is due Mon 28 Dec with only $1,689.16 available that day.",
-      "amount": "112.46",
-      "when": "2026-12-28"
-    },
-    {
-      "id": "negative_balance:2026-12-28",
+      "id": "negative_balance:2027-01-27",
       "type": "negative_balance",
       "severity": "critical",
-      "title": "Balance goes negative Mon 28 Dec",
-      "detail": "Projected -$112.46 on Mon 28 Dec. Lowest point is -$1,961.49 on Wed 27 Jan.",
-      "amount": "1961.49",
-      "when": "2026-12-28"
-    },
-    {
-      "id": "large_payment:mortgage:2026-12-28",
-      "type": "large_payment",
-      "severity": "high",
-      "title": "Mortgage $1,801.62 may be short",
-      "detail": "Mortgage of $1,801.62 is due Mon 28 Dec against a projected opening balance of $1,689.16.",
-      "amount": "112.46",
-      "when": "2026-12-28"
-    },
-    {
-      "id": "discretionary:2027-01-12",
-      "type": "discretionary",
-      "severity": "medium",
-      "title": "Nothing available to spend: -$926.00",
-      "detail": "Over the next 30 days the balance reaches -$926.00 on Tue 12 Jan. That is bills and income only — no everyday spending is counted in it, so anything spent makes it worse by that much.",
-      "amount": "926.00",
-      "when": "2027-01-12"
+      "title": "Balance goes negative Wed 27 Jan",
+      "detail": "Projected -$59.87 on Wed 27 Jan. Lowest point is -$59.87 on Wed 27 Jan.",
+      "amount": "59.87",
+      "when": "2027-01-27"
     }
   ],
   "plan": {
-    "summary": "Deferring Lowes $126.00, Home Depot $100.00, Netflix $21.31, Loew & Patel braces $400.00, Capital One CC $163.00, Chase CC Amazon $136.00, Chase CC United $88.00, Barclay Old Navy $84.78, Comcast $138.93 frees $1,258.02, which is short of the $1,961.49 needed by 28 Dec.",
-    "shortfall": "1961.49",
-    "problem_day": "2026-12-28",
+    "summary": "Deferring Culligan $307.70 before 27 Jan frees $307.70 and covers the $59.87 shortfall.",
+    "shortfall": "59.87",
+    "problem_day": "2027-01-27",
     "candidates": [
       {
-        "name": "Lowes",
-        "amount": "126.00",
-        "date": "2026-12-18",
+        "name": "Culligan",
+        "amount": "307.70",
+        "date": "2027-01-04",
         "tier": 5
-      },
-      {
-        "name": "Home Depot",
-        "amount": "100.00",
-        "date": "2026-12-14",
-        "tier": 5
-      },
-      {
-        "name": "Netflix",
-        "amount": "21.31",
-        "date": "2026-12-23",
-        "tier": 5
-      },
-      {
-        "name": "Loew & Patel braces",
-        "amount": "400.00",
-        "date": "2026-12-15",
-        "tier": 4
-      },
-      {
-        "name": "Capital One CC",
-        "amount": "163.00",
-        "date": "2026-12-17",
-        "tier": 3
-      },
-      {
-        "name": "Chase CC Amazon",
-        "amount": "136.00",
-        "date": "2026-12-17",
-        "tier": 3
-      },
-      {
-        "name": "Chase CC United",
-        "amount": "88.00",
-        "date": "2026-12-22",
-        "tier": 3
-      },
-      {
-        "name": "Barclay Old Navy",
-        "amount": "84.78",
-        "date": "2026-12-27",
-        "tier": 3
-      },
-      {
-        "name": "Comcast",
-        "amount": "138.93",
-        "date": "2026-12-18",
-        "tier": 2
       }
     ],
-    "covered": false
+    "covered": true
   },
   "deferral_window": [
-    {
-      "id": "mortgage",
-      "name": "Mortgage",
-      "date": "2026-12-14",
-      "amount": "1801.62",
-      "tier": 1,
-      "deferrable": false,
-      "secured": true,
-      "deferred": false,
-      "in_week": true
-    },
-    {
-      "id": "home-depot",
-      "name": "Home Depot",
-      "date": "2026-12-14",
-      "amount": "100.00",
-      "tier": 5,
-      "deferrable": true,
-      "secured": false,
-      "deferred": false,
-      "in_week": true
-    },
     {
       "id": "loew-patel-braces",
       "name": "Loew & Patel braces",
@@ -934,34 +821,6 @@
   "lookahead_days": 14,
   "bills": [
     {
-      "id": "home-depot",
-      "name": "Home Depot",
-      "amount": "100.00",
-      "due_day": 14,
-      "frequency": "monthly",
-      "next_date": "2026-12-14",
-      "tier": 5,
-      "active": true,
-      "variable": true,
-      "needs_review": false,
-      "source": "statement",
-      "note": ""
-    },
-    {
-      "id": "mortgage",
-      "name": "Mortgage",
-      "amount": "1801.62",
-      "due_day": null,
-      "frequency": "biweekly",
-      "next_date": "2026-12-14",
-      "tier": 1,
-      "active": true,
-      "variable": false,
-      "needs_review": true,
-      "source": "statement",
-      "note": "CORRECTED from semimonthly to biweekly. 15 consecutive payments 12/15/2025-06/29/2026 are exactly 14 days apart. Semimonthly modelled 24/yr; biweekly is 26/yr, a $3,603.24/yr difference. Extra same-week entries in the statements are failed-payment retries, not additional payments."
-    },
-    {
       "id": "loew-patel-braces",
       "name": "Loew & Patel braces",
       "amount": "400.00",
@@ -1214,6 +1073,20 @@
       "note": ""
     },
     {
+      "id": "mortgage",
+      "name": "Mortgage",
+      "amount": "1801.62",
+      "due_day": null,
+      "frequency": "biweekly",
+      "next_date": "2026-12-28",
+      "tier": 1,
+      "active": true,
+      "variable": false,
+      "needs_review": true,
+      "source": "statement",
+      "note": "CORRECTED from semimonthly to biweekly. 15 consecutive payments 12/15/2025-06/29/2026 are exactly 14 days apart. Semimonthly modelled 24/yr; biweekly is 26/yr, a $3,603.24/yr difference. Extra same-week entries in the statements are failed-payment retries, not additional payments."
+    },
+    {
       "id": "affirm",
       "name": "Affirm",
       "amount": "73.07",
@@ -1394,6 +1267,20 @@
       "needs_review": false,
       "source": "club-portal",
       "note": "ACTUAL from the club portal (household, 11 Aug 2026): $500.00 due 2027-01-12. Modelled at $517.50 because every card payment in 19 months of statements carried the club's 3.5% convenience fee ($475.00 became $491.63). Paying by Venmo or check costs $500.00 - the one Venmo payment on 11/01/2024 was c"
+    },
+    {
+      "id": "home-depot",
+      "name": "Home Depot",
+      "amount": "100.00",
+      "due_day": 14,
+      "frequency": "monthly",
+      "next_date": "2027-01-14",
+      "tier": 5,
+      "active": true,
+      "variable": true,
+      "needs_review": false,
+      "source": "statement",
+      "note": ""
     },
     {
       "id": "lacrosse-2627-inst-3",
