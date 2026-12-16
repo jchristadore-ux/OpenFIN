@@ -83,16 +83,7 @@
       "date": "2026-09-11"
     }
   ],
-  "risks": {
-    "negative_balance:2027-01-27": {
-      "type": "negative_balance",
-      "severity": "critical",
-      "amount": "59.87",
-      "when": "2027-01-27",
-      "first_seen": "2026-12-15T03:11:56.566982-05:00",
-      "last_seen": "2026-12-15T23:54:49.075601-05:00"
-    }
-  },
+  "risks": {},
   "last_daily_sent": "2026-08-31T14:19:49.288583-04:00",
   "_migrated_from": {
     "last_run_iso": "2026-08-10T14:34:07.133815-04:00",
