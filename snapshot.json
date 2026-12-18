@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-17T19:00:08.443508-05:00",
-  "today": "2026-12-17",
+  "generated_at": "2026-12-18T11:35:06.771233-05:00",
+  "today": "2026-12-18",
   "balance": "3598.18",
   "balance_is_fresh": false,
   "balance_entered_at": null,
-  "end_of_day": "3299.18",
-  "end_of_week": "4966.99",
-  "end_of_month": "2188.27",
+  "end_of_day": "6766.38",
+  "end_of_week": "5265.99",
+  "end_of_month": "2487.27",
   "week_end": "2026-12-20",
-  "minimum_balance": "501.13",
+  "minimum_balance": "800.13",
   "minimum_date": "2027-01-27",
   "shortfall": "0.00",
   "allowance": "0.00",
   "discretionary": {
-    "safe": "1436.62",
+    "safe": "1735.62",
     "explain": [
       [
         "Balance now",
@@ -25,66 +25,73 @@
       ],
       [
         "Bills over the next 30 days",
-        "-12113.34"
+        "-11814.34"
       ],
       [
-        "Where that ends up, 15 Jan",
-        "4702.01"
+        "Where that ends up, 16 Jan",
+        "5001.01"
       ],
       [
         "Lowest point along the way, 14 Jan",
-        "1436.62"
+        "1735.62"
       ],
       [
         "Available to spend",
-        "1436.62"
+        "1735.62"
       ]
     ],
-    "headroom": "1436.62",
+    "headroom": "1735.62",
     "headroom_day": "2027-01-14",
-    "per_day": "49.54",
+    "per_day": "61.99",
     "per_day_day": "2027-01-14",
     "window_days": 30,
-    "window_end": "2027-01-15",
+    "window_end": "2027-01-16",
     "components": {
       "balance": "3598.18",
-      "window_end": "2027-01-15"
+      "window_end": "2027-01-16"
     }
   },
   "today_bills": [
     {
-      "name": "Capital One CC",
-      "amount": "163.00",
-      "tier": 3,
+      "name": "CCU car loan",
+      "amount": "306.90",
+      "tier": 1,
       "autopay": true,
       "deferred": false
     },
     {
-      "name": "Chase CC Amazon",
-      "amount": "136.00",
+      "name": "Comcast",
+      "amount": "138.93",
+      "tier": 2,
+      "autopay": true,
+      "deferred": false
+    },
+    {
+      "name": "Lowes",
+      "amount": "126.00",
+      "tier": 5,
+      "autopay": true,
+      "deferred": false
+    },
+    {
+      "name": "Upgrade basement",
+      "amount": "86.36",
       "tier": 3,
       "autopay": true,
       "deferred": false
     }
   ],
-  "today_income": [],
+  "today_income": [
+    {
+      "name": "Leslie payroll",
+      "amount": "2957.39"
+    },
+    {
+      "name": "NJ unemployment",
+      "amount": "869.00"
+    }
+  ],
   "this_week": [
-    {
-      "date": "2026-12-17",
-      "name": "Capital One CC",
-      "amount": "163.00",
-      "direction": "out",
-      "tier": 3,
-      "deferred": false
-    },
-    {
-      "date": "2026-12-17",
-      "name": "Chase CC Amazon",
-      "amount": "136.00",
-      "direction": "out",
-      "tier": 3,
-      "deferred": false
-    },
     {
       "date": "2026-12-18",
       "name": "Leslie payroll",
@@ -248,244 +255,244 @@
   ],
   "curve": [
     {
-      "date": "2026-12-17",
-      "closing": "3299.18"
-    },
-    {
       "date": "2026-12-18",
-      "closing": "6467.38"
+      "closing": "6766.38"
     },
     {
       "date": "2026-12-19",
-      "closing": "5376.85"
+      "closing": "5675.85"
     },
     {
       "date": "2026-12-20",
-      "closing": "4966.99"
+      "closing": "5265.99"
     },
     {
       "date": "2026-12-21",
-      "closing": "4966.99"
+      "closing": "5265.99"
     },
     {
       "date": "2026-12-22",
-      "closing": "4878.99"
+      "closing": "5177.99"
     },
     {
       "date": "2026-12-23",
-      "closing": "4857.68"
+      "closing": "5156.68"
     },
     {
       "date": "2026-12-24",
-      "closing": "3777.42"
+      "closing": "4076.42"
     },
     {
       "date": "2026-12-25",
-      "closing": "4646.42"
+      "closing": "4945.42"
     },
     {
       "date": "2026-12-26",
-      "closing": "4646.42"
+      "closing": "4945.42"
     },
     {
       "date": "2026-12-27",
-      "closing": "4151.78"
+      "closing": "4450.78"
     },
     {
       "date": "2026-12-28",
-      "closing": "2350.16"
+      "closing": "2649.16"
     },
     {
       "date": "2026-12-29",
-      "closing": "2188.27"
+      "closing": "2487.27"
     },
     {
       "date": "2026-12-30",
-      "closing": "2188.27"
+      "closing": "2487.27"
     },
     {
       "date": "2026-12-31",
-      "closing": "2188.27"
+      "closing": "2487.27"
     },
     {
       "date": "2027-01-01",
-      "closing": "6014.66"
+      "closing": "6313.66"
     },
     {
       "date": "2027-01-02",
-      "closing": "6014.66"
+      "closing": "6313.66"
     },
     {
       "date": "2027-01-03",
-      "closing": "5425.24"
+      "closing": "5724.24"
     },
     {
       "date": "2027-01-04",
-      "closing": "5081.54"
+      "closing": "5380.54"
     },
     {
       "date": "2027-01-05",
-      "closing": "5081.54"
+      "closing": "5380.54"
     },
     {
       "date": "2027-01-06",
-      "closing": "4693.30"
+      "closing": "4992.30"
     },
     {
       "date": "2027-01-07",
-      "closing": "4516.00"
+      "closing": "4815.00"
     },
     {
       "date": "2027-01-08",
-      "closing": "5235.00"
+      "closing": "5534.00"
     },
     {
       "date": "2027-01-09",
-      "closing": "5235.00"
+      "closing": "5534.00"
     },
     {
       "date": "2027-01-10",
-      "closing": "4825.14"
+      "closing": "5124.14"
     },
     {
       "date": "2027-01-11",
-      "closing": "2632.39"
+      "closing": "2931.39"
     },
     {
       "date": "2027-01-12",
-      "closing": "1536.62"
+      "closing": "1835.62"
     },
     {
       "date": "2027-01-13",
-      "closing": "1536.62"
+      "closing": "1835.62"
     },
     {
       "date": "2027-01-14",
-      "closing": "1436.62"
+      "closing": "1735.62"
     },
     {
       "date": "2027-01-15",
-      "closing": "4702.01"
+      "closing": "5001.01"
     },
     {
       "date": "2027-01-16",
-      "closing": "4702.01"
+      "closing": "5001.01"
     },
     {
       "date": "2027-01-17",
-      "closing": "3993.15"
+      "closing": "4292.15"
     },
     {
       "date": "2027-01-18",
-      "closing": "3334.96"
+      "closing": "3633.96"
     },
     {
       "date": "2027-01-19",
-      "closing": "3117.96"
+      "closing": "3416.96"
     },
     {
       "date": "2027-01-20",
-      "closing": "3117.96"
+      "closing": "3416.96"
     },
     {
       "date": "2027-01-21",
-      "closing": "3117.96"
+      "closing": "3416.96"
     },
     {
       "date": "2027-01-22",
-      "closing": "3898.96"
+      "closing": "4197.96"
     },
     {
       "date": "2027-01-23",
-      "closing": "3877.65"
+      "closing": "4176.65"
     },
     {
       "date": "2027-01-24",
-      "closing": "2387.53"
+      "closing": "2686.53"
     },
     {
       "date": "2027-01-25",
-      "closing": "585.91"
+      "closing": "884.91"
     },
     {
       "date": "2027-01-26",
-      "closing": "585.91"
+      "closing": "884.91"
     },
     {
       "date": "2027-01-27",
-      "closing": "501.13"
+      "closing": "800.13"
     },
     {
       "date": "2027-01-28",
-      "closing": "501.13"
+      "closing": "800.13"
     },
     {
       "date": "2027-01-29",
-      "closing": "4165.63"
+      "closing": "4464.63"
     },
     {
       "date": "2027-01-30",
-      "closing": "4165.63"
+      "closing": "4464.63"
     },
     {
       "date": "2027-01-31",
-      "closing": "3755.77"
+      "closing": "4054.77"
     },
     {
       "date": "2027-02-01",
-      "closing": "3755.77"
+      "closing": "4054.77"
     },
     {
       "date": "2027-02-02",
-      "closing": "3755.77"
+      "closing": "4054.77"
     },
     {
       "date": "2027-02-03",
-      "closing": "3577.49"
+      "closing": "3876.49"
     },
     {
       "date": "2027-02-04",
-      "closing": "3233.79"
+      "closing": "3532.79"
     },
     {
       "date": "2027-02-05",
-      "closing": "4102.79"
+      "closing": "4401.79"
     },
     {
       "date": "2027-02-06",
-      "closing": "3714.55"
+      "closing": "4013.55"
     },
     {
       "date": "2027-02-07",
-      "closing": "3304.69"
+      "closing": "3603.69"
     },
     {
       "date": "2027-02-08",
-      "closing": "1353.07"
+      "closing": "1652.07"
     },
     {
       "date": "2027-02-09",
-      "closing": "1353.07"
+      "closing": "1652.07"
     },
     {
       "date": "2027-02-10",
-      "closing": "1353.07"
+      "closing": "1652.07"
     },
     {
       "date": "2027-02-11",
-      "closing": "891.76"
+      "closing": "1190.76"
     },
     {
       "date": "2027-02-12",
-      "closing": "4139.88"
+      "closing": "4438.88"
     },
     {
       "date": "2027-02-13",
-      "closing": "4139.88"
+      "closing": "4438.88"
     },
     {
       "date": "2027-02-14",
-      "closing": "3630.02"
+      "closing": "3929.02"
+    },
+    {
+      "date": "2027-02-15",
+      "closing": "3368.02"
     }
   ],
   "risks": [],
@@ -497,28 +504,6 @@
     "covered": true
   },
   "deferral_window": [
-    {
-      "id": "capital-one",
-      "name": "Capital One CC",
-      "date": "2026-12-17",
-      "amount": "163.00",
-      "tier": 3,
-      "deferrable": true,
-      "secured": false,
-      "deferred": false,
-      "in_week": true
-    },
-    {
-      "id": "chase-amazon",
-      "name": "Chase CC Amazon",
-      "date": "2026-12-17",
-      "amount": "136.00",
-      "tier": 3,
-      "deferrable": true,
-      "secured": false,
-      "deferred": false,
-      "in_week": true
-    },
     {
       "id": "ccu-car-loan",
       "name": "CCU car loan",
@@ -765,34 +750,6 @@
   "deferred_total": "0.00",
   "lookahead_days": 14,
   "bills": [
-    {
-      "id": "capital-one",
-      "name": "Capital One CC",
-      "amount": "105.00",
-      "due_day": 17,
-      "frequency": "monthly",
-      "next_date": "2026-12-17",
-      "tier": 3,
-      "active": true,
-      "variable": true,
-      "needs_review": false,
-      "source": "household",
-      "note": "Renegotiated to $105.00 (household, 11 Aug 2026). Was $154.00."
-    },
-    {
-      "id": "chase-amazon",
-      "name": "Chase CC Amazon",
-      "amount": "80.00",
-      "due_day": 17,
-      "frequency": "monthly",
-      "next_date": "2026-12-17",
-      "tier": 3,
-      "active": true,
-      "variable": true,
-      "needs_review": false,
-      "source": "household",
-      "note": "Renegotiated to $80.00 (household, 11 Aug 2026). Card ending 8026. Autopay 16th-18th."
-    },
     {
       "id": "ccu-car-loan",
       "name": "CCU car loan",
@@ -1226,6 +1183,34 @@
       "needs_review": false,
       "source": "household",
       "note": "Renegotiated to $161.00 (household, 11 Aug 2026). Was $1,244.29 for 12 months - a $1,083.29/month reduction, the single largest change in this ledger."
+    },
+    {
+      "id": "capital-one",
+      "name": "Capital One CC",
+      "amount": "105.00",
+      "due_day": 17,
+      "frequency": "monthly",
+      "next_date": "2027-01-17",
+      "tier": 3,
+      "active": true,
+      "variable": true,
+      "needs_review": false,
+      "source": "household",
+      "note": "Renegotiated to $105.00 (household, 11 Aug 2026). Was $154.00."
+    },
+    {
+      "id": "chase-amazon",
+      "name": "Chase CC Amazon",
+      "amount": "80.00",
+      "due_day": 17,
+      "frequency": "monthly",
+      "next_date": "2027-01-17",
+      "tier": 3,
+      "active": true,
+      "variable": true,
+      "needs_review": false,
+      "source": "household",
+      "note": "Renegotiated to $80.00 (household, 11 Aug 2026). Card ending 8026. Autopay 16th-18th."
     },
     {
       "id": "lacrosse-2627-inst-3",
