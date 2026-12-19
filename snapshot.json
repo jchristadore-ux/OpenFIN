@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-18T18:59:26.073458-05:00",
-  "today": "2026-12-18",
+  "generated_at": "2026-12-19T10:39:39.309389-05:00",
+  "today": "2026-12-19",
   "balance": "3598.18",
   "balance_is_fresh": false,
   "balance_entered_at": null,
-  "end_of_day": "6766.38",
-  "end_of_week": "5265.99",
-  "end_of_month": "2487.27",
+  "end_of_day": "2507.65",
+  "end_of_week": "2097.79",
+  "end_of_month": "-680.93",
   "week_end": "2026-12-20",
-  "minimum_balance": "800.13",
+  "minimum_balance": "-2368.07",
   "minimum_date": "2027-01-27",
-  "shortfall": "0.00",
+  "shortfall": "2368.07",
   "allowance": "0.00",
   "discretionary": {
-    "safe": "1735.62",
+    "safe": "-1432.58",
     "explain": [
       [
         "Balance now",
@@ -21,125 +21,61 @@
       ],
       [
         "Income over the next 30 days",
-        "13217.17"
+        "9390.78"
       ],
       [
         "Bills over the next 30 days",
-        "-11814.34"
+        "-11865.01"
       ],
       [
-        "Where that ends up, 16 Jan",
-        "5001.01"
+        "Where that ends up, 17 Jan",
+        "1123.95"
       ],
       [
         "Lowest point along the way, 14 Jan",
-        "1735.62"
+        "-1432.58"
       ],
       [
         "Available to spend",
-        "1735.62"
+        "-1432.58"
       ]
     ],
-    "headroom": "1735.62",
+    "headroom": "-1432.58",
     "headroom_day": "2027-01-14",
-    "per_day": "61.99",
-    "per_day_day": "2027-01-14",
+    "per_day": "-61.90",
+    "per_day_day": "2026-12-29",
     "window_days": 30,
-    "window_end": "2027-01-16",
+    "window_end": "2027-01-17",
     "components": {
       "balance": "3598.18",
-      "window_end": "2027-01-16"
+      "window_end": "2027-01-17"
     }
   },
   "today_bills": [
     {
-      "name": "CCU car loan",
-      "amount": "306.90",
-      "tier": 1,
-      "autopay": true,
-      "deferred": false
-    },
-    {
-      "name": "Comcast",
-      "amount": "138.93",
+      "name": "Town of Clinton water",
+      "amount": "873.53",
       "tier": 2,
-      "autopay": true,
+      "autopay": false,
       "deferred": false
     },
     {
-      "name": "Lowes",
-      "amount": "126.00",
-      "tier": 5,
-      "autopay": true,
+      "name": "IRS state",
+      "amount": "114.00",
+      "tier": 2,
+      "autopay": false,
       "deferred": false
     },
     {
-      "name": "Upgrade basement",
-      "amount": "86.36",
-      "tier": 3,
-      "autopay": true,
+      "name": "IRS federal",
+      "amount": "103.00",
+      "tier": 2,
+      "autopay": false,
       "deferred": false
     }
   ],
-  "today_income": [
-    {
-      "name": "Leslie payroll",
-      "amount": "2957.39"
-    },
-    {
-      "name": "NJ unemployment",
-      "amount": "869.00"
-    }
-  ],
+  "today_income": [],
   "this_week": [
-    {
-      "date": "2026-12-18",
-      "name": "Leslie payroll",
-      "amount": "2957.39",
-      "direction": "in",
-      "tier": 0,
-      "deferred": false
-    },
-    {
-      "date": "2026-12-18",
-      "name": "NJ unemployment",
-      "amount": "869.00",
-      "direction": "in",
-      "tier": 0,
-      "deferred": false
-    },
-    {
-      "date": "2026-12-18",
-      "name": "CCU car loan",
-      "amount": "306.90",
-      "direction": "out",
-      "tier": 1,
-      "deferred": false
-    },
-    {
-      "date": "2026-12-18",
-      "name": "Comcast",
-      "amount": "138.93",
-      "direction": "out",
-      "tier": 2,
-      "deferred": false
-    },
-    {
-      "date": "2026-12-18",
-      "name": "Lowes",
-      "amount": "126.00",
-      "direction": "out",
-      "tier": 5,
-      "deferred": false
-    },
-    {
-      "date": "2026-12-18",
-      "name": "Upgrade basement",
-      "amount": "86.36",
-      "direction": "out",
-      "tier": 3,
-      "deferred": false
-    },
     {
       "date": "2026-12-19",
       "name": "Town of Clinton water",
@@ -255,299 +191,311 @@
   ],
   "curve": [
     {
-      "date": "2026-12-18",
-      "closing": "6766.38"
-    },
-    {
       "date": "2026-12-19",
-      "closing": "5675.85"
+      "closing": "2507.65"
     },
     {
       "date": "2026-12-20",
-      "closing": "5265.99"
+      "closing": "2097.79"
     },
     {
       "date": "2026-12-21",
-      "closing": "5265.99"
+      "closing": "2097.79"
     },
     {
       "date": "2026-12-22",
-      "closing": "5177.99"
+      "closing": "2009.79"
     },
     {
       "date": "2026-12-23",
-      "closing": "5156.68"
+      "closing": "1988.48"
     },
     {
       "date": "2026-12-24",
-      "closing": "4076.42"
+      "closing": "908.22"
     },
     {
       "date": "2026-12-25",
-      "closing": "4945.42"
+      "closing": "1777.22"
     },
     {
       "date": "2026-12-26",
-      "closing": "4945.42"
+      "closing": "1777.22"
     },
     {
       "date": "2026-12-27",
-      "closing": "4450.78"
+      "closing": "1282.58"
     },
     {
       "date": "2026-12-28",
-      "closing": "2649.16"
+      "closing": "-519.04"
     },
     {
       "date": "2026-12-29",
-      "closing": "2487.27"
+      "closing": "-680.93"
     },
     {
       "date": "2026-12-30",
-      "closing": "2487.27"
+      "closing": "-680.93"
     },
     {
       "date": "2026-12-31",
-      "closing": "2487.27"
+      "closing": "-680.93"
     },
     {
       "date": "2027-01-01",
-      "closing": "6313.66"
+      "closing": "3145.46"
     },
     {
       "date": "2027-01-02",
-      "closing": "6313.66"
+      "closing": "3145.46"
     },
     {
       "date": "2027-01-03",
-      "closing": "5724.24"
+      "closing": "2556.04"
     },
     {
       "date": "2027-01-04",
-      "closing": "5380.54"
+      "closing": "2212.34"
     },
     {
       "date": "2027-01-05",
-      "closing": "5380.54"
+      "closing": "2212.34"
     },
     {
       "date": "2027-01-06",
-      "closing": "4992.30"
+      "closing": "1824.10"
     },
     {
       "date": "2027-01-07",
-      "closing": "4815.00"
+      "closing": "1646.80"
     },
     {
       "date": "2027-01-08",
-      "closing": "5534.00"
+      "closing": "2365.80"
     },
     {
       "date": "2027-01-09",
-      "closing": "5534.00"
+      "closing": "2365.80"
     },
     {
       "date": "2027-01-10",
-      "closing": "5124.14"
+      "closing": "1955.94"
     },
     {
       "date": "2027-01-11",
-      "closing": "2931.39"
+      "closing": "-236.81"
     },
     {
       "date": "2027-01-12",
-      "closing": "1835.62"
+      "closing": "-1332.58"
     },
     {
       "date": "2027-01-13",
-      "closing": "1835.62"
+      "closing": "-1332.58"
     },
     {
       "date": "2027-01-14",
-      "closing": "1735.62"
+      "closing": "-1432.58"
     },
     {
       "date": "2027-01-15",
-      "closing": "5001.01"
+      "closing": "1832.81"
     },
     {
       "date": "2027-01-16",
-      "closing": "5001.01"
+      "closing": "1832.81"
     },
     {
       "date": "2027-01-17",
-      "closing": "4292.15"
+      "closing": "1123.95"
     },
     {
       "date": "2027-01-18",
-      "closing": "3633.96"
+      "closing": "465.76"
     },
     {
       "date": "2027-01-19",
-      "closing": "3416.96"
+      "closing": "248.76"
     },
     {
       "date": "2027-01-20",
-      "closing": "3416.96"
+      "closing": "248.76"
     },
     {
       "date": "2027-01-21",
-      "closing": "3416.96"
+      "closing": "248.76"
     },
     {
       "date": "2027-01-22",
-      "closing": "4197.96"
+      "closing": "1029.76"
     },
     {
       "date": "2027-01-23",
-      "closing": "4176.65"
+      "closing": "1008.45"
     },
     {
       "date": "2027-01-24",
-      "closing": "2686.53"
+      "closing": "-481.67"
     },
     {
       "date": "2027-01-25",
-      "closing": "884.91"
+      "closing": "-2283.29"
     },
     {
       "date": "2027-01-26",
-      "closing": "884.91"
+      "closing": "-2283.29"
     },
     {
       "date": "2027-01-27",
-      "closing": "800.13"
+      "closing": "-2368.07"
     },
     {
       "date": "2027-01-28",
-      "closing": "800.13"
+      "closing": "-2368.07"
     },
     {
       "date": "2027-01-29",
-      "closing": "4464.63"
+      "closing": "1296.43"
     },
     {
       "date": "2027-01-30",
-      "closing": "4464.63"
+      "closing": "1296.43"
     },
     {
       "date": "2027-01-31",
-      "closing": "4054.77"
+      "closing": "886.57"
     },
     {
       "date": "2027-02-01",
-      "closing": "4054.77"
+      "closing": "886.57"
     },
     {
       "date": "2027-02-02",
-      "closing": "4054.77"
+      "closing": "886.57"
     },
     {
       "date": "2027-02-03",
-      "closing": "3876.49"
+      "closing": "708.29"
     },
     {
       "date": "2027-02-04",
-      "closing": "3532.79"
+      "closing": "364.59"
     },
     {
       "date": "2027-02-05",
-      "closing": "4401.79"
+      "closing": "1233.59"
     },
     {
       "date": "2027-02-06",
-      "closing": "4013.55"
+      "closing": "845.35"
     },
     {
       "date": "2027-02-07",
-      "closing": "3603.69"
+      "closing": "435.49"
     },
     {
       "date": "2027-02-08",
-      "closing": "1652.07"
+      "closing": "-1516.13"
     },
     {
       "date": "2027-02-09",
-      "closing": "1652.07"
+      "closing": "-1516.13"
     },
     {
       "date": "2027-02-10",
-      "closing": "1652.07"
+      "closing": "-1516.13"
     },
     {
       "date": "2027-02-11",
-      "closing": "1190.76"
+      "closing": "-1977.44"
     },
     {
       "date": "2027-02-12",
-      "closing": "4438.88"
+      "closing": "1270.68"
     },
     {
       "date": "2027-02-13",
-      "closing": "4438.88"
+      "closing": "1270.68"
     },
     {
       "date": "2027-02-14",
-      "closing": "3929.02"
+      "closing": "760.82"
     },
     {
       "date": "2027-02-15",
-      "closing": "3368.02"
+      "closing": "199.82"
+    },
+    {
+      "date": "2027-02-16",
+      "closing": "199.82"
     }
   ],
-  "risks": [],
+  "risks": [
+    {
+      "id": "secured_payment:mortgage:2026-12-28",
+      "type": "secured_payment",
+      "severity": "critical",
+      "title": "Mortgage may not clear",
+      "detail": "Mortgage of $1,801.62 is due Mon 28 Dec with only $1,282.58 available that day.",
+      "amount": "519.04",
+      "when": "2026-12-28"
+    },
+    {
+      "id": "negative_balance:2026-12-28",
+      "type": "negative_balance",
+      "severity": "critical",
+      "title": "Balance goes negative Mon 28 Dec",
+      "detail": "Projected -$519.04 on Mon 28 Dec. Lowest point is -$2,368.07 on Wed 27 Jan.",
+      "amount": "2368.07",
+      "when": "2026-12-28"
+    },
+    {
+      "id": "large_payment:mortgage:2026-12-28",
+      "type": "large_payment",
+      "severity": "high",
+      "title": "Mortgage $1,801.62 may be short",
+      "detail": "Mortgage of $1,801.62 is due Mon 28 Dec against a projected opening balance of $1,282.58.",
+      "amount": "519.04",
+      "when": "2026-12-28"
+    },
+    {
+      "id": "discretionary:2027-01-14",
+      "type": "discretionary",
+      "severity": "medium",
+      "title": "Nothing available to spend: -$1,432.58",
+      "detail": "Over the next 30 days the balance reaches -$1,432.58 on Thu 14 Jan. That is bills and income only — no everyday spending is counted in it, so anything spent makes it worse by that much.",
+      "amount": "1432.58",
+      "when": "2027-01-14"
+    }
+  ],
   "plan": {
-    "summary": "No shortfall to solve.",
-    "shortfall": "0.00",
-    "problem_day": null,
-    "candidates": [],
-    "covered": true
+    "summary": "Deferring Netflix $21.31, Chase CC United $88.00, Barclay Old Navy $84.78 frees $194.09, which is short of the $2,368.07 needed by 28 Dec.",
+    "shortfall": "2368.07",
+    "problem_day": "2026-12-28",
+    "candidates": [
+      {
+        "name": "Netflix",
+        "amount": "21.31",
+        "date": "2026-12-23",
+        "tier": 5
+      },
+      {
+        "name": "Chase CC United",
+        "amount": "88.00",
+        "date": "2026-12-22",
+        "tier": 3
+      },
+      {
+        "name": "Barclay Old Navy",
+        "amount": "84.78",
+        "date": "2026-12-27",
+        "tier": 3
+      }
+    ],
+    "covered": false
   },
   "deferral_window": [
-    {
-      "id": "ccu-car-loan",
-      "name": "CCU car loan",
-      "date": "2026-12-18",
-      "amount": "306.90",
-      "tier": 1,
-      "deferrable": false,
-      "secured": true,
-      "deferred": false,
-      "in_week": true
-    },
-    {
-      "id": "internet",
-      "name": "Comcast",
-      "date": "2026-12-18",
-      "amount": "138.93",
-      "tier": 2,
-      "deferrable": true,
-      "secured": false,
-      "deferred": false,
-      "in_week": true
-    },
-    {
-      "id": "lowes",
-      "name": "Lowes",
-      "date": "2026-12-18",
-      "amount": "126.00",
-      "tier": 5,
-      "deferrable": true,
-      "secured": false,
-      "deferred": false,
-      "in_week": true
-    },
-    {
-      "id": "upgrade-basement",
-      "name": "Upgrade basement",
-      "date": "2026-12-18",
-      "amount": "86.36",
-      "tier": 3,
-      "deferrable": false,
-      "secured": false,
-      "deferred": false,
-      "in_week": true
-    },
     {
       "id": "clinton-water",
       "name": "Town of Clinton water",
@@ -750,62 +698,6 @@
   "deferred_total": "0.00",
   "lookahead_days": 14,
   "bills": [
-    {
-      "id": "ccu-car-loan",
-      "name": "CCU car loan",
-      "amount": "306.90",
-      "due_day": 18,
-      "frequency": "monthly",
-      "next_date": "2026-12-18",
-      "tier": 1,
-      "active": true,
-      "variable": false,
-      "needs_review": false,
-      "source": "household",
-      "note": "FOUND in the statements under 'CONSUMERSCREDITCK-WTH', which is why the earlier search for 'CCU' missed it. $306.90 on 01/20, 02/18, 03/18, 04/20, 05/18 and 06/18/2026. Secured against the car, so never proposed for deferral."
-    },
-    {
-      "id": "internet",
-      "name": "Comcast",
-      "amount": "138.93",
-      "due_day": 18,
-      "frequency": "monthly",
-      "next_date": "2026-12-18",
-      "tier": 2,
-      "active": true,
-      "variable": false,
-      "needs_review": false,
-      "source": "statement",
-      "note": "Amount corrected from $145.00, due day from 20 to 18."
-    },
-    {
-      "id": "lowes",
-      "name": "Lowes",
-      "amount": "69.00",
-      "due_day": 18,
-      "frequency": "monthly",
-      "next_date": "2026-12-18",
-      "tier": 5,
-      "active": true,
-      "variable": true,
-      "needs_review": false,
-      "source": "household",
-      "note": "Renegotiated to $69.00 (household, 11 Aug 2026). Was $122.00."
-    },
-    {
-      "id": "upgrade-basement",
-      "name": "Upgrade basement",
-      "amount": "86.36",
-      "due_day": 18,
-      "frequency": "monthly",
-      "next_date": "2026-12-18",
-      "tier": 3,
-      "active": true,
-      "variable": false,
-      "needs_review": false,
-      "source": "household",
-      "note": "Renegotiated to $86.36 (household, 11 Aug 2026). Was $287.85."
-    },
     {
       "id": "irs-federal",
       "name": "IRS federal",
@@ -1213,6 +1105,62 @@
       "note": "Renegotiated to $80.00 (household, 11 Aug 2026). Card ending 8026. Autopay 16th-18th."
     },
     {
+      "id": "ccu-car-loan",
+      "name": "CCU car loan",
+      "amount": "306.90",
+      "due_day": 18,
+      "frequency": "monthly",
+      "next_date": "2027-01-18",
+      "tier": 1,
+      "active": true,
+      "variable": false,
+      "needs_review": false,
+      "source": "household",
+      "note": "FOUND in the statements under 'CONSUMERSCREDITCK-WTH', which is why the earlier search for 'CCU' missed it. $306.90 on 01/20, 02/18, 03/18, 04/20, 05/18 and 06/18/2026. Secured against the car, so never proposed for deferral."
+    },
+    {
+      "id": "internet",
+      "name": "Comcast",
+      "amount": "138.93",
+      "due_day": 18,
+      "frequency": "monthly",
+      "next_date": "2027-01-18",
+      "tier": 2,
+      "active": true,
+      "variable": false,
+      "needs_review": false,
+      "source": "statement",
+      "note": "Amount corrected from $145.00, due day from 20 to 18."
+    },
+    {
+      "id": "lowes",
+      "name": "Lowes",
+      "amount": "69.00",
+      "due_day": 18,
+      "frequency": "monthly",
+      "next_date": "2027-01-18",
+      "tier": 5,
+      "active": true,
+      "variable": true,
+      "needs_review": false,
+      "source": "household",
+      "note": "Renegotiated to $69.00 (household, 11 Aug 2026). Was $122.00."
+    },
+    {
+      "id": "upgrade-basement",
+      "name": "Upgrade basement",
+      "amount": "86.36",
+      "due_day": 18,
+      "frequency": "monthly",
+      "next_date": "2027-01-18",
+      "tier": 3,
+      "active": true,
+      "variable": false,
+      "needs_review": false,
+      "source": "household",
+      "note": "Renegotiated to $86.36 (household, 11 Aug 2026). Was $287.85."
+    },
+    {
       "id": "lacrosse-2627-inst-3",
       "name": "NJ Total Select 3of4",
       "amount": "517.50",
@@ -1355,32 +1303,32 @@
   ],
   "income": [
     {
-      "id": "leslie-payroll",
-      "name": "Leslie payroll",
-      "amount": "2957.39",
-      "due_day": null,
-      "frequency": "biweekly",
-      "next_date": "2026-12-18",
-      "tier": 5,
-      "active": true,
-      "variable": false,
-      "needs_review": true,
-      "source": "household",
-      "note": "Added 11 Sep 2026: Leslie has returned to work, $2,957.39 every two weeks. ANCHOR IS AN ASSUMPTION: the placeholder first cheque was dated 11 Sep 2026, so the first full modelled pay is set two weeks later, 25 Sep 2026. That also keeps it off today, whose deposit is already inside the entered balanc"
-    },
-    {
       "id": "unemployment",
       "name": "NJ unemployment",
       "amount": "869.00",
       "due_day": null,
       "frequency": "weekly",
-      "next_date": "2026-12-18",
+      "next_date": "2026-12-25",
       "tier": 5,
       "active": true,
       "variable": false,
       "needs_review": true,
       "source": "household",
       "note": "Added 11 Sep 2026. Replaces the weekly Insight Global payroll, which ended. $869/week as stated by the household. ANCHOR IS AN ASSUMPTION: set to 18 Sep 2026 so the first modelled payment falls after today's entered balance rather than on top of it. Correct the anchor to the real payment weekday onc"
+    },
+    {
+      "id": "leslie-payroll",
+      "name": "Leslie payroll",
+      "amount": "2957.39",
+      "due_day": null,
+      "frequency": "biweekly",
+      "next_date": "2027-01-01",
+      "tier": 5,
+      "active": true,
+      "variable": false,
+      "needs_review": true,
+      "source": "household",
+      "note": "Added 11 Sep 2026: Leslie has returned to work, $2,957.39 every two weeks. ANCHOR IS AN ASSUMPTION: the placeholder first cheque was dated 11 Sep 2026, so the first full modelled pay is set two weeks later, 25 Sep 2026. That also keeps it off today, whose deposit is already inside the entered balanc"
     },
     {
       "id": "boe-payroll",
