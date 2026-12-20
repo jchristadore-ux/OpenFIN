@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-19T18:38:24.770012-05:00",
-  "today": "2026-12-19",
+  "generated_at": "2026-12-20T10:55:28.572085-05:00",
+  "today": "2026-12-20",
   "balance": "3598.18",
   "balance_is_fresh": false,
   "balance_entered_at": null,
-  "end_of_day": "2507.65",
-  "end_of_week": "2097.79",
-  "end_of_month": "-680.93",
+  "end_of_day": "3188.32",
+  "end_of_week": "3188.32",
+  "end_of_month": "409.60",
   "week_end": "2026-12-20",
-  "minimum_balance": "-2368.07",
+  "minimum_balance": "-1277.54",
   "minimum_date": "2027-01-27",
-  "shortfall": "2368.07",
+  "shortfall": "1277.54",
   "allowance": "0.00",
   "discretionary": {
-    "safe": "-1432.58",
+    "safe": "-342.05",
     "explain": [
       [
         "Balance now",
@@ -25,50 +25,43 @@
       ],
       [
         "Bills over the next 30 days",
-        "-11865.01"
+        "-11432.67"
       ],
       [
-        "Where that ends up, 17 Jan",
-        "1123.95"
+        "Where that ends up, 18 Jan",
+        "1556.29"
       ],
       [
         "Lowest point along the way, 14 Jan",
-        "-1432.58"
+        "-342.05"
       ],
       [
         "Available to spend",
-        "-1432.58"
+        "-342.05"
       ]
     ],
-    "headroom": "-1432.58",
+    "headroom": "-342.05",
     "headroom_day": "2027-01-14",
-    "per_day": "-61.90",
-    "per_day_day": "2026-12-29",
+    "per_day": "-13.16",
+    "per_day_day": "2027-01-14",
     "window_days": 30,
-    "window_end": "2027-01-17",
+    "window_end": "2027-01-18",
     "components": {
       "balance": "3598.18",
-      "window_end": "2027-01-17"
+      "window_end": "2027-01-18"
     }
   },
   "today_bills": [
     {
-      "name": "Town of Clinton water",
-      "amount": "873.53",
+      "name": "Groceries",
+      "amount": "319.09",
       "tier": 2,
       "autopay": false,
       "deferred": false
     },
     {
-      "name": "IRS state",
-      "amount": "114.00",
-      "tier": 2,
-      "autopay": false,
-      "deferred": false
-    },
-    {
-      "name": "IRS federal",
-      "amount": "103.00",
+      "name": "Fuel",
+      "amount": "90.77",
       "tier": 2,
       "autopay": false,
       "deferred": false
@@ -76,30 +69,6 @@
   ],
   "today_income": [],
   "this_week": [
-    {
-      "date": "2026-12-19",
-      "name": "Town of Clinton water",
-      "amount": "873.53",
-      "direction": "out",
-      "tier": 2,
-      "deferred": false
-    },
-    {
-      "date": "2026-12-19",
-      "name": "IRS state",
-      "amount": "114.00",
-      "direction": "out",
-      "tier": 2,
-      "deferred": false
-    },
-    {
-      "date": "2026-12-19",
-      "name": "IRS federal",
-      "amount": "103.00",
-      "direction": "out",
-      "tier": 2,
-      "deferred": false
-    },
     {
       "date": "2026-12-20",
       "name": "Groceries",
@@ -191,289 +160,301 @@
   ],
   "curve": [
     {
-      "date": "2026-12-19",
-      "closing": "2507.65"
-    },
-    {
       "date": "2026-12-20",
-      "closing": "2097.79"
+      "closing": "3188.32"
     },
     {
       "date": "2026-12-21",
-      "closing": "2097.79"
+      "closing": "3188.32"
     },
     {
       "date": "2026-12-22",
-      "closing": "2009.79"
+      "closing": "3100.32"
     },
     {
       "date": "2026-12-23",
-      "closing": "1988.48"
+      "closing": "3079.01"
     },
     {
       "date": "2026-12-24",
-      "closing": "908.22"
+      "closing": "1998.75"
     },
     {
       "date": "2026-12-25",
-      "closing": "1777.22"
+      "closing": "2867.75"
     },
     {
       "date": "2026-12-26",
-      "closing": "1777.22"
+      "closing": "2867.75"
     },
     {
       "date": "2026-12-27",
-      "closing": "1282.58"
+      "closing": "2373.11"
     },
     {
       "date": "2026-12-28",
-      "closing": "-519.04"
+      "closing": "571.49"
     },
     {
       "date": "2026-12-29",
-      "closing": "-680.93"
+      "closing": "409.60"
     },
     {
       "date": "2026-12-30",
-      "closing": "-680.93"
+      "closing": "409.60"
     },
     {
       "date": "2026-12-31",
-      "closing": "-680.93"
+      "closing": "409.60"
     },
     {
       "date": "2027-01-01",
-      "closing": "3145.46"
+      "closing": "4235.99"
     },
     {
       "date": "2027-01-02",
-      "closing": "3145.46"
+      "closing": "4235.99"
     },
     {
       "date": "2027-01-03",
-      "closing": "2556.04"
+      "closing": "3646.57"
     },
     {
       "date": "2027-01-04",
-      "closing": "2212.34"
+      "closing": "3302.87"
     },
     {
       "date": "2027-01-05",
-      "closing": "2212.34"
+      "closing": "3302.87"
     },
     {
       "date": "2027-01-06",
-      "closing": "1824.10"
+      "closing": "2914.63"
     },
     {
       "date": "2027-01-07",
-      "closing": "1646.80"
+      "closing": "2737.33"
     },
     {
       "date": "2027-01-08",
-      "closing": "2365.80"
+      "closing": "3456.33"
     },
     {
       "date": "2027-01-09",
-      "closing": "2365.80"
+      "closing": "3456.33"
     },
     {
       "date": "2027-01-10",
-      "closing": "1955.94"
+      "closing": "3046.47"
     },
     {
       "date": "2027-01-11",
-      "closing": "-236.81"
+      "closing": "853.72"
     },
     {
       "date": "2027-01-12",
-      "closing": "-1332.58"
+      "closing": "-242.05"
     },
     {
       "date": "2027-01-13",
-      "closing": "-1332.58"
+      "closing": "-242.05"
     },
     {
       "date": "2027-01-14",
-      "closing": "-1432.58"
+      "closing": "-342.05"
     },
     {
       "date": "2027-01-15",
-      "closing": "1832.81"
+      "closing": "2923.34"
     },
     {
       "date": "2027-01-16",
-      "closing": "1832.81"
+      "closing": "2923.34"
     },
     {
       "date": "2027-01-17",
-      "closing": "1123.95"
+      "closing": "2214.48"
     },
     {
       "date": "2027-01-18",
-      "closing": "465.76"
+      "closing": "1556.29"
     },
     {
       "date": "2027-01-19",
-      "closing": "248.76"
+      "closing": "1339.29"
     },
     {
       "date": "2027-01-20",
-      "closing": "248.76"
+      "closing": "1339.29"
     },
     {
       "date": "2027-01-21",
-      "closing": "248.76"
+      "closing": "1339.29"
     },
     {
       "date": "2027-01-22",
-      "closing": "1029.76"
+      "closing": "2120.29"
     },
     {
       "date": "2027-01-23",
-      "closing": "1008.45"
+      "closing": "2098.98"
     },
     {
       "date": "2027-01-24",
-      "closing": "-481.67"
+      "closing": "608.86"
     },
     {
       "date": "2027-01-25",
-      "closing": "-2283.29"
+      "closing": "-1192.76"
     },
     {
       "date": "2027-01-26",
-      "closing": "-2283.29"
+      "closing": "-1192.76"
     },
     {
       "date": "2027-01-27",
-      "closing": "-2368.07"
+      "closing": "-1277.54"
     },
     {
       "date": "2027-01-28",
-      "closing": "-2368.07"
+      "closing": "-1277.54"
     },
     {
       "date": "2027-01-29",
-      "closing": "1296.43"
+      "closing": "2386.96"
     },
     {
       "date": "2027-01-30",
-      "closing": "1296.43"
+      "closing": "2386.96"
     },
     {
       "date": "2027-01-31",
-      "closing": "886.57"
+      "closing": "1977.10"
     },
     {
       "date": "2027-02-01",
-      "closing": "886.57"
+      "closing": "1977.10"
     },
     {
       "date": "2027-02-02",
-      "closing": "886.57"
+      "closing": "1977.10"
     },
     {
       "date": "2027-02-03",
-      "closing": "708.29"
+      "closing": "1798.82"
     },
     {
       "date": "2027-02-04",
-      "closing": "364.59"
+      "closing": "1455.12"
     },
     {
       "date": "2027-02-05",
-      "closing": "1233.59"
+      "closing": "2324.12"
     },
     {
       "date": "2027-02-06",
-      "closing": "845.35"
+      "closing": "1935.88"
     },
     {
       "date": "2027-02-07",
-      "closing": "435.49"
+      "closing": "1526.02"
     },
     {
       "date": "2027-02-08",
-      "closing": "-1516.13"
+      "closing": "-425.60"
     },
     {
       "date": "2027-02-09",
-      "closing": "-1516.13"
+      "closing": "-425.60"
     },
     {
       "date": "2027-02-10",
-      "closing": "-1516.13"
+      "closing": "-425.60"
     },
     {
       "date": "2027-02-11",
-      "closing": "-1977.44"
+      "closing": "-886.91"
     },
     {
       "date": "2027-02-12",
-      "closing": "1270.68"
+      "closing": "2361.21"
     },
     {
       "date": "2027-02-13",
-      "closing": "1270.68"
+      "closing": "2361.21"
     },
     {
       "date": "2027-02-14",
-      "closing": "760.82"
+      "closing": "1851.35"
     },
     {
       "date": "2027-02-15",
-      "closing": "199.82"
+      "closing": "1290.35"
     },
     {
       "date": "2027-02-16",
-      "closing": "199.82"
+      "closing": "1290.35"
+    },
+    {
+      "date": "2027-02-17",
+      "closing": "991.35"
     }
   ],
   "risks": [
     {
-      "id": "secured_payment:mortgage:2026-12-28",
+      "id": "negative_balance:2027-01-12",
+      "type": "negative_balance",
+      "severity": "critical",
+      "title": "Balance goes negative Tue 12 Jan",
+      "detail": "Projected -$242.05 on Tue 12 Jan. Lowest point is -$1,277.54 on Wed 27 Jan.",
+      "amount": "1277.54",
+      "when": "2027-01-12"
+    },
+    {
+      "id": "secured_payment:mortgage:2027-01-25",
       "type": "secured_payment",
       "severity": "critical",
       "title": "Mortgage may not clear",
-      "detail": "Mortgage of $1,801.62 is due Mon 28 Dec with only $1,282.58 available that day.",
-      "amount": "519.04",
-      "when": "2026-12-28"
+      "detail": "Mortgage of $1,801.62 is due Mon 25 Jan with only $608.86 available that day.",
+      "amount": "1192.76",
+      "when": "2027-01-25"
     },
     {
-      "id": "negative_balance:2026-12-28",
-      "type": "negative_balance",
-      "severity": "critical",
-      "title": "Balance goes negative Mon 28 Dec",
-      "detail": "Projected -$519.04 on Mon 28 Dec. Lowest point is -$2,368.07 on Wed 27 Jan.",
-      "amount": "2368.07",
-      "when": "2026-12-28"
-    },
-    {
-      "id": "large_payment:mortgage:2026-12-28",
+      "id": "large_payment:mortgage:2027-01-25",
       "type": "large_payment",
       "severity": "high",
       "title": "Mortgage $1,801.62 may be short",
-      "detail": "Mortgage of $1,801.62 is due Mon 28 Dec against a projected opening balance of $1,282.58.",
-      "amount": "519.04",
-      "when": "2026-12-28"
+      "detail": "Mortgage of $1,801.62 is due Mon 25 Jan against a projected opening balance of $608.86.",
+      "amount": "1192.76",
+      "when": "2027-01-25"
     },
     {
       "id": "discretionary:2027-01-14",
       "type": "discretionary",
       "severity": "medium",
-      "title": "Nothing available to spend: -$1,432.58",
-      "detail": "Over the next 30 days the balance reaches -$1,432.58 on Thu 14 Jan. That is bills and income only — no everyday spending is counted in it, so anything spent makes it worse by that much.",
-      "amount": "1432.58",
+      "title": "Nothing available to spend: -$342.05",
+      "detail": "Over the next 30 days the balance reaches -$342.05 on Thu 14 Jan. That is bills and income only — no everyday spending is counted in it, so anything spent makes it worse by that much.",
+      "amount": "342.05",
       "when": "2027-01-14"
     }
   ],
   "plan": {
-    "summary": "Deferring Netflix $21.31, Chase CC United $88.00, Barclay Old Navy $84.78 frees $194.09, which is short of the $2,368.07 needed by 28 Dec.",
-    "shortfall": "2368.07",
-    "problem_day": "2026-12-28",
+    "summary": "Deferring Culligan $307.70, TJX Rewards $36.00, Netflix $21.31, NJ Total Select 2of4 $517.50, Republic trash Q1 $177.30, PNC $150.00, Chase CC United $88.00 before 12 Jan frees $1,297.81 and covers the $1,277.54 shortfall.",
+    "shortfall": "1277.54",
+    "problem_day": "2027-01-12",
     "candidates": [
+      {
+        "name": "Culligan",
+        "amount": "307.70",
+        "date": "2027-01-04",
+        "tier": 5
+      },
+      {
+        "name": "TJX Rewards",
+        "amount": "36.00",
+        "date": "2027-01-04",
+        "tier": 5
+      },
       {
         "name": "Netflix",
         "amount": "21.31",
@@ -481,54 +462,33 @@
         "tier": 5
       },
       {
+        "name": "NJ Total Select 2of4",
+        "amount": "517.50",
+        "date": "2027-01-12",
+        "tier": 4
+      },
+      {
+        "name": "Republic trash Q1",
+        "amount": "177.30",
+        "date": "2027-01-07",
+        "tier": 4
+      },
+      {
+        "name": "PNC",
+        "amount": "150.00",
+        "date": "2027-01-08",
+        "tier": 3
+      },
+      {
         "name": "Chase CC United",
         "amount": "88.00",
         "date": "2026-12-22",
         "tier": 3
-      },
-      {
-        "name": "Barclay Old Navy",
-        "amount": "84.78",
-        "date": "2026-12-27",
-        "tier": 3
       }
     ],
-    "covered": false
+    "covered": true
   },
   "deferral_window": [
-    {
-      "id": "clinton-water",
-      "name": "Town of Clinton water",
-      "date": "2026-12-19",
-      "amount": "873.53",
-      "tier": 2,
-      "deferrable": false,
-      "secured": false,
-      "deferred": false,
-      "in_week": true
-    },
-    {
-      "id": "irs-state",
-      "name": "IRS state",
-      "date": "2026-12-19",
-      "amount": "114.00",
-      "tier": 2,
-      "deferrable": false,
-      "secured": false,
-      "deferred": false,
-      "in_week": true
-    },
-    {
-      "id": "irs-federal",
-      "name": "IRS federal",
-      "date": "2026-12-19",
-      "amount": "103.00",
-      "tier": 2,
-      "deferrable": false,
-      "secured": false,
-      "deferred": false,
-      "in_week": true
-    },
     {
       "id": "groceries",
       "name": "Groceries",
@@ -698,48 +658,6 @@
   "deferred_total": "0.00",
   "lookahead_days": 14,
   "bills": [
-    {
-      "id": "irs-federal",
-      "name": "IRS federal",
-      "amount": "103.00",
-      "due_day": 19,
-      "frequency": "monthly",
-      "next_date": "2026-12-19",
-      "tier": 2,
-      "active": true,
-      "variable": false,
-      "needs_review": false,
-      "source": "household",
-      "note": "New instalment plan, $103.00/month, per the household. Not yet visible in any statement. Non-deferrable: missing an IRS instalment can void the agreement."
-    },
-    {
-      "id": "irs-state",
-      "name": "IRS state",
-      "amount": "114.00",
-      "due_day": 19,
-      "frequency": "monthly",
-      "next_date": "2026-12-19",
-      "tier": 2,
-      "active": true,
-      "variable": false,
-      "needs_review": true,
-      "source": "household",
-      "note": "New, $114.00/month, per the household. Due day assumed the same as the federal instalment; confirm. Not yet visible in any statement."
-    },
-    {
-      "id": "clinton-water",
-      "name": "Town of Clinton water",
-      "amount": "294.03",
-      "due_day": null,
-      "frequency": "quarterly",
-      "next_date": "2026-12-19",
-      "tier": 2,
-      "active": true,
-      "variable": true,
-      "needs_review": true,
-      "source": "household",
-      "note": "Actual annual spend: 2022 $1,088.42, 2023 $1,121.76, 2024 $1,318.11 (mean $1,176.10). Billed irregularly - between two and five payments a year, not on a fixed date - so this is the annual mean spread over four quarters rather than a real due date."
-    },
     {
       "id": "fuel",
       "name": "Fuel",
@@ -1161,6 +1079,34 @@
       "note": "Renegotiated to $86.36 (household, 11 Aug 2026). Was $287.85."
     },
     {
+      "id": "irs-federal",
+      "name": "IRS federal",
+      "amount": "103.00",
+      "due_day": 19,
+      "frequency": "monthly",
+      "next_date": "2027-01-19",
+      "tier": 2,
+      "active": true,
+      "variable": false,
+      "needs_review": false,
+      "source": "household",
+      "note": "New instalment plan, $103.00/month, per the household. Not yet visible in any statement. Non-deferrable: missing an IRS instalment can void the agreement."
+    },
+    {
+      "id": "irs-state",
+      "name": "IRS state",
+      "amount": "114.00",
+      "due_day": 19,
+      "frequency": "monthly",
+      "next_date": "2027-01-19",
+      "tier": 2,
+      "active": true,
+      "variable": false,
+      "needs_review": true,
+      "source": "household",
+      "note": "New, $114.00/month, per the household. Due day assumed the same as the federal instalment; confirm. Not yet visible in any statement."
+    },
+    {
       "id": "lacrosse-2627-inst-3",
       "name": "NJ Total Select 3of4",
       "amount": "517.50",
@@ -1173,6 +1119,20 @@
       "needs_review": false,
       "source": "club-portal",
       "note": "ACTUAL from the club portal (household, 11 Aug 2026): $500.00 due 2027-03-09. Modelled at $517.50 because every card payment in 19 months of statements carried the club's 3.5% convenience fee ($475.00 became $491.63). Paying by Venmo or check costs $500.00 - the one Venmo payment on 11/01/2024 was c"
+    },
+    {
+      "id": "clinton-water",
+      "name": "Town of Clinton water",
+      "amount": "294.03",
+      "due_day": null,
+      "frequency": "quarterly",
+      "next_date": "2027-03-19",
+      "tier": 2,
+      "active": true,
+      "variable": true,
+      "needs_review": true,
+      "source": "household",
+      "note": "Actual annual spend: 2022 $1,088.42, 2023 $1,121.76, 2024 $1,318.11 (mean $1,176.10). Billed irregularly - between two and five payments a year, not on a fixed date - so this is the annual mean spread over four quarters rather than a real due date."
     },
     {
       "id": "lacrosse-2627-inst-4",
