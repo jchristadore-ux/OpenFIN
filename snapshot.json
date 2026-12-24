@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-23T20:00:11.861400-05:00",
-  "today": "2026-12-23",
+  "generated_at": "2026-12-24T12:30:14.547063-05:00",
+  "today": "2026-12-24",
   "balance": "3598.18",
   "balance_is_fresh": false,
   "balance_entered_at": null,
-  "end_of_day": "3576.87",
-  "end_of_week": "2870.97",
-  "end_of_month": "907.46",
+  "end_of_day": "2517.92",
+  "end_of_week": "2892.28",
+  "end_of_month": "928.77",
   "week_end": "2026-12-27",
-  "minimum_balance": "-779.68",
+  "minimum_balance": "-758.37",
   "minimum_date": "2027-01-27",
-  "shortfall": "779.68",
+  "shortfall": "758.37",
   "allowance": "0.00",
   "discretionary": {
-    "safe": "155.81",
+    "safe": "177.12",
     "explain": [
       [
         "Balance now",
@@ -21,55 +21,54 @@
       ],
       [
         "Income over the next 30 days",
-        "9390.78"
+        "10259.78"
       ],
       [
         "Bills over the next 30 days",
-        "-11151.81"
+        "-11218.50"
       ],
       [
-        "Where that ends up, 21 Jan",
-        "1837.15"
+        "Where that ends up, 22 Jan",
+        "2639.46"
       ],
       [
         "Lowest point along the way, 14 Jan",
-        "155.81"
+        "177.12"
       ],
       [
         "Available to spend",
-        "155.81"
+        "177.12"
       ]
     ],
-    "headroom": "155.81",
+    "headroom": "177.12",
     "headroom_day": "2027-01-14",
-    "per_day": "6.77",
+    "per_day": "8.05",
     "per_day_day": "2027-01-14",
     "window_days": 30,
-    "window_end": "2027-01-21",
+    "window_end": "2027-01-22",
     "components": {
       "balance": "3598.18",
-      "window_end": "2027-01-21"
+      "window_end": "2027-01-22"
     }
   },
   "today_bills": [
     {
-      "name": "Netflix",
-      "amount": "21.31",
-      "tier": 5,
+      "name": "Kia",
+      "amount": "742.65",
+      "tier": 1,
+      "autopay": true,
+      "deferred": false
+    },
+    {
+      "name": "Upstart past bills (from Sep)",
+      "amount": "337.61",
+      "tier": 3,
       "autopay": true,
       "deferred": false
     }
   ],
   "today_income": [],
   "this_week": [
-    {
-      "date": "2026-12-23",
-      "name": "Netflix",
-      "amount": "21.31",
-      "direction": "out",
-      "tier": 5,
-      "deferred": false
-    },
     {
       "date": "2026-12-24",
       "name": "Kia",
@@ -193,244 +192,244 @@
   ],
   "curve": [
     {
-      "date": "2026-12-23",
-      "closing": "3576.87"
-    },
-    {
       "date": "2026-12-24",
-      "closing": "2496.61"
+      "closing": "2517.92"
     },
     {
       "date": "2026-12-25",
-      "closing": "3365.61"
+      "closing": "3386.92"
     },
     {
       "date": "2026-12-26",
-      "closing": "3365.61"
+      "closing": "3386.92"
     },
     {
       "date": "2026-12-27",
-      "closing": "2870.97"
+      "closing": "2892.28"
     },
     {
       "date": "2026-12-28",
-      "closing": "1069.35"
+      "closing": "1090.66"
     },
     {
       "date": "2026-12-29",
-      "closing": "907.46"
+      "closing": "928.77"
     },
     {
       "date": "2026-12-30",
-      "closing": "907.46"
+      "closing": "928.77"
     },
     {
       "date": "2026-12-31",
-      "closing": "907.46"
+      "closing": "928.77"
     },
     {
       "date": "2027-01-01",
-      "closing": "4733.85"
+      "closing": "4755.16"
     },
     {
       "date": "2027-01-02",
-      "closing": "4733.85"
+      "closing": "4755.16"
     },
     {
       "date": "2027-01-03",
-      "closing": "4144.43"
+      "closing": "4165.74"
     },
     {
       "date": "2027-01-04",
-      "closing": "3800.73"
+      "closing": "3822.04"
     },
     {
       "date": "2027-01-05",
-      "closing": "3800.73"
+      "closing": "3822.04"
     },
     {
       "date": "2027-01-06",
-      "closing": "3412.49"
+      "closing": "3433.80"
     },
     {
       "date": "2027-01-07",
-      "closing": "3235.19"
+      "closing": "3256.50"
     },
     {
       "date": "2027-01-08",
-      "closing": "3954.19"
+      "closing": "3975.50"
     },
     {
       "date": "2027-01-09",
-      "closing": "3954.19"
+      "closing": "3975.50"
     },
     {
       "date": "2027-01-10",
-      "closing": "3544.33"
+      "closing": "3565.64"
     },
     {
       "date": "2027-01-11",
-      "closing": "1351.58"
+      "closing": "1372.89"
     },
     {
       "date": "2027-01-12",
-      "closing": "255.81"
+      "closing": "277.12"
     },
     {
       "date": "2027-01-13",
-      "closing": "255.81"
+      "closing": "277.12"
     },
     {
       "date": "2027-01-14",
-      "closing": "155.81"
+      "closing": "177.12"
     },
     {
       "date": "2027-01-15",
-      "closing": "3421.20"
+      "closing": "3442.51"
     },
     {
       "date": "2027-01-16",
-      "closing": "3421.20"
+      "closing": "3442.51"
     },
     {
       "date": "2027-01-17",
-      "closing": "2712.34"
+      "closing": "2733.65"
     },
     {
       "date": "2027-01-18",
-      "closing": "2054.15"
+      "closing": "2075.46"
     },
     {
       "date": "2027-01-19",
-      "closing": "1837.15"
+      "closing": "1858.46"
     },
     {
       "date": "2027-01-20",
-      "closing": "1837.15"
+      "closing": "1858.46"
     },
     {
       "date": "2027-01-21",
-      "closing": "1837.15"
+      "closing": "1858.46"
     },
     {
       "date": "2027-01-22",
-      "closing": "2618.15"
+      "closing": "2639.46"
     },
     {
       "date": "2027-01-23",
-      "closing": "2596.84"
+      "closing": "2618.15"
     },
     {
       "date": "2027-01-24",
-      "closing": "1106.72"
+      "closing": "1128.03"
     },
     {
       "date": "2027-01-25",
-      "closing": "-694.90"
+      "closing": "-673.59"
     },
     {
       "date": "2027-01-26",
-      "closing": "-694.90"
+      "closing": "-673.59"
     },
     {
       "date": "2027-01-27",
-      "closing": "-779.68"
+      "closing": "-758.37"
     },
     {
       "date": "2027-01-28",
-      "closing": "-779.68"
+      "closing": "-758.37"
     },
     {
       "date": "2027-01-29",
-      "closing": "2884.82"
+      "closing": "2906.13"
     },
     {
       "date": "2027-01-30",
-      "closing": "2884.82"
+      "closing": "2906.13"
     },
     {
       "date": "2027-01-31",
-      "closing": "2474.96"
+      "closing": "2496.27"
     },
     {
       "date": "2027-02-01",
-      "closing": "2474.96"
+      "closing": "2496.27"
     },
     {
       "date": "2027-02-02",
-      "closing": "2474.96"
+      "closing": "2496.27"
     },
     {
       "date": "2027-02-03",
-      "closing": "2296.68"
+      "closing": "2317.99"
     },
     {
       "date": "2027-02-04",
-      "closing": "1952.98"
+      "closing": "1974.29"
     },
     {
       "date": "2027-02-05",
-      "closing": "2821.98"
+      "closing": "2843.29"
     },
     {
       "date": "2027-02-06",
-      "closing": "2433.74"
+      "closing": "2455.05"
     },
     {
       "date": "2027-02-07",
-      "closing": "2023.88"
+      "closing": "2045.19"
     },
     {
       "date": "2027-02-08",
-      "closing": "72.26"
+      "closing": "93.57"
     },
     {
       "date": "2027-02-09",
-      "closing": "72.26"
+      "closing": "93.57"
     },
     {
       "date": "2027-02-10",
-      "closing": "72.26"
+      "closing": "93.57"
     },
     {
       "date": "2027-02-11",
-      "closing": "-389.05"
+      "closing": "-367.74"
     },
     {
       "date": "2027-02-12",
-      "closing": "2859.07"
+      "closing": "2880.38"
     },
     {
       "date": "2027-02-13",
-      "closing": "2859.07"
+      "closing": "2880.38"
     },
     {
       "date": "2027-02-14",
-      "closing": "2349.21"
+      "closing": "2370.52"
     },
     {
       "date": "2027-02-15",
-      "closing": "1788.21"
+      "closing": "1809.52"
     },
     {
       "date": "2027-02-16",
-      "closing": "1788.21"
+      "closing": "1809.52"
     },
     {
       "date": "2027-02-17",
-      "closing": "1489.21"
+      "closing": "1510.52"
     },
     {
       "date": "2027-02-18",
-      "closing": "831.02"
+      "closing": "852.33"
     },
     {
       "date": "2027-02-19",
-      "closing": "1483.02"
+      "closing": "1504.33"
     },
     {
       "date": "2027-02-20",
-      "closing": "1483.02"
+      "closing": "1504.33"
+    },
+    {
+      "date": "2027-02-21",
+      "closing": "1094.47"
     }
   ],
   "risks": [
@@ -439,8 +438,8 @@
       "type": "secured_payment",
       "severity": "critical",
       "title": "Mortgage may not clear",
-      "detail": "Mortgage of $1,801.62 is due Mon 25 Jan with only $1,106.72 available that day.",
-      "amount": "694.90",
+      "detail": "Mortgage of $1,801.62 is due Mon 25 Jan with only $1,128.03 available that day.",
+      "amount": "673.59",
       "when": "2027-01-25"
     },
     {
@@ -448,8 +447,8 @@
       "type": "negative_balance",
       "severity": "critical",
       "title": "Balance goes negative Mon 25 Jan",
-      "detail": "Projected -$694.90 on Mon 25 Jan. Lowest point is -$779.68 on Wed 27 Jan.",
-      "amount": "779.68",
+      "detail": "Projected -$673.59 on Mon 25 Jan. Lowest point is -$758.37 on Wed 27 Jan.",
+      "amount": "758.37",
       "when": "2027-01-25"
     },
     {
@@ -457,14 +456,14 @@
       "type": "large_payment",
       "severity": "high",
       "title": "Mortgage $1,801.62 may be short",
-      "detail": "Mortgage of $1,801.62 is due Mon 25 Jan against a projected opening balance of $1,106.72.",
-      "amount": "694.90",
+      "detail": "Mortgage of $1,801.62 is due Mon 25 Jan against a projected opening balance of $1,128.03.",
+      "amount": "673.59",
       "when": "2027-01-25"
     }
   ],
   "plan": {
-    "summary": "Deferring Culligan $307.70, Lowes $126.00, Home Depot $100.00, TJX Rewards $36.00, Netflix $21.31, Netflix $21.31, NJ Total Select 2of4 $517.50 before 25 Jan frees $1,129.82 and covers the $779.68 shortfall.",
-    "shortfall": "779.68",
+    "summary": "Deferring Culligan $307.70, Lowes $126.00, Home Depot $100.00, TJX Rewards $36.00, Netflix $21.31, NJ Total Select 2of4 $517.50 before 25 Jan frees $1,108.51 and covers the $758.37 shortfall.",
+    "shortfall": "758.37",
     "problem_day": "2027-01-25",
     "candidates": [
       {
@@ -494,12 +493,6 @@
       {
         "name": "Netflix",
         "amount": "21.31",
-        "date": "2026-12-23",
-        "tier": 5
-      },
-      {
-        "name": "Netflix",
-        "amount": "21.31",
         "date": "2027-01-23",
         "tier": 5
       },
@@ -513,17 +506,6 @@
     "covered": true
   },
   "deferral_window": [
-    {
-      "id": "netflix",
-      "name": "Netflix",
-      "date": "2026-12-23",
-      "amount": "21.31",
-      "tier": 5,
-      "deferrable": true,
-      "secured": false,
-      "deferred": false,
-      "in_week": true
-    },
     {
       "id": "car-payment",
       "name": "Kia",
@@ -726,20 +708,6 @@
   "deferred_total": "0.00",
   "lookahead_days": 14,
   "bills": [
-    {
-      "id": "netflix",
-      "name": "Netflix",
-      "amount": "21.31",
-      "due_day": 23,
-      "frequency": "monthly",
-      "next_date": "2026-12-23",
-      "tier": 5,
-      "active": true,
-      "variable": false,
-      "needs_review": false,
-      "source": "statement",
-      "note": ""
-    },
     {
       "id": "car-payment",
       "name": "Kia",
@@ -1173,6 +1141,20 @@
       "needs_review": false,
       "source": "household",
       "note": "Renegotiated to $46.00 (household, 11 Aug 2026). Card ending 6319. Autopay 21st-23rd."
+    },
+    {
+      "id": "netflix",
+      "name": "Netflix",
+      "amount": "21.31",
+      "due_day": 23,
+      "frequency": "monthly",
+      "next_date": "2027-01-23",
+      "tier": 5,
+      "active": true,
+      "variable": false,
+      "needs_review": false,
+      "source": "statement",
+      "note": ""
     },
     {
       "id": "lacrosse-2627-inst-3",
