@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-25T19:44:30.001091-05:00",
-  "today": "2026-12-25",
+  "generated_at": "2026-12-26T11:45:11.714233-05:00",
+  "today": "2026-12-26",
   "balance": "3598.18",
   "balance_is_fresh": false,
   "balance_entered_at": null,
-  "end_of_day": "4467.18",
-  "end_of_week": "3972.54",
-  "end_of_month": "2009.03",
+  "end_of_day": "3598.18",
+  "end_of_week": "3103.54",
+  "end_of_month": "1140.03",
   "week_end": "2026-12-27",
-  "minimum_balance": "285.11",
-  "minimum_date": "2027-02-22",
-  "shortfall": "0.00",
+  "minimum_balance": "-605.20",
+  "minimum_date": "2027-02-23",
+  "shortfall": "605.20",
   "allowance": "0.00",
   "discretionary": {
-    "safe": "1257.38",
+    "safe": "388.38",
     "explain": [
       [
         "Balance now",
@@ -21,52 +21,39 @@
       ],
       [
         "Income over the next 30 days",
-        "10259.78"
+        "9390.78"
       ],
       [
         "Bills over the next 30 days",
-        "-10159.55"
+        "-11649.67"
       ],
       [
-        "Where that ends up, 23 Jan",
-        "3698.41"
+        "Where that ends up, 24 Jan",
+        "1339.29"
       ],
       [
         "Lowest point along the way, 14 Jan",
-        "1257.38"
+        "388.38"
       ],
       [
         "Available to spend",
-        "1257.38"
+        "388.38"
       ]
     ],
-    "headroom": "1257.38",
+    "headroom": "388.38",
     "headroom_day": "2027-01-14",
-    "per_day": "59.88",
+    "per_day": "19.42",
     "per_day_day": "2027-01-14",
     "window_days": 30,
-    "window_end": "2027-01-23",
+    "window_end": "2027-01-24",
     "components": {
       "balance": "3598.18",
-      "window_end": "2027-01-23"
+      "window_end": "2027-01-24"
     }
   },
   "today_bills": [],
-  "today_income": [
-    {
-      "name": "NJ unemployment",
-      "amount": "869.00"
-    }
-  ],
+  "today_income": [],
   "this_week": [
-    {
-      "date": "2026-12-25",
-      "name": "NJ unemployment",
-      "amount": "869.00",
-      "direction": "in",
-      "tier": 0,
-      "deferred": false
-    },
     {
       "date": "2026-12-27",
       "name": "Groceries",
@@ -166,252 +153,317 @@
   ],
   "curve": [
     {
-      "date": "2026-12-25",
-      "closing": "4467.18"
-    },
-    {
       "date": "2026-12-26",
-      "closing": "4467.18"
+      "closing": "3598.18"
     },
     {
       "date": "2026-12-27",
-      "closing": "3972.54"
+      "closing": "3103.54"
     },
     {
       "date": "2026-12-28",
-      "closing": "2170.92"
+      "closing": "1301.92"
     },
     {
       "date": "2026-12-29",
-      "closing": "2009.03"
+      "closing": "1140.03"
     },
     {
       "date": "2026-12-30",
-      "closing": "2009.03"
+      "closing": "1140.03"
     },
     {
       "date": "2026-12-31",
-      "closing": "2009.03"
+      "closing": "1140.03"
     },
     {
       "date": "2027-01-01",
-      "closing": "5835.42"
+      "closing": "4966.42"
     },
     {
       "date": "2027-01-02",
-      "closing": "5835.42"
+      "closing": "4966.42"
     },
     {
       "date": "2027-01-03",
-      "closing": "5246.00"
+      "closing": "4377.00"
     },
     {
       "date": "2027-01-04",
-      "closing": "4902.30"
+      "closing": "4033.30"
     },
     {
       "date": "2027-01-05",
-      "closing": "4902.30"
+      "closing": "4033.30"
     },
     {
       "date": "2027-01-06",
-      "closing": "4514.06"
+      "closing": "3645.06"
     },
     {
       "date": "2027-01-07",
-      "closing": "4336.76"
+      "closing": "3467.76"
     },
     {
       "date": "2027-01-08",
-      "closing": "5055.76"
+      "closing": "4186.76"
     },
     {
       "date": "2027-01-09",
-      "closing": "5055.76"
+      "closing": "4186.76"
     },
     {
       "date": "2027-01-10",
-      "closing": "4645.90"
+      "closing": "3776.90"
     },
     {
       "date": "2027-01-11",
-      "closing": "2453.15"
+      "closing": "1584.15"
     },
     {
       "date": "2027-01-12",
-      "closing": "1357.38"
+      "closing": "488.38"
     },
     {
       "date": "2027-01-13",
-      "closing": "1357.38"
+      "closing": "488.38"
     },
     {
       "date": "2027-01-14",
-      "closing": "1257.38"
+      "closing": "388.38"
     },
     {
       "date": "2027-01-15",
-      "closing": "4522.77"
+      "closing": "3653.77"
     },
     {
       "date": "2027-01-16",
-      "closing": "4522.77"
+      "closing": "3653.77"
     },
     {
       "date": "2027-01-17",
-      "closing": "3813.91"
+      "closing": "2944.91"
     },
     {
       "date": "2027-01-18",
-      "closing": "3155.72"
+      "closing": "2286.72"
     },
     {
       "date": "2027-01-19",
-      "closing": "2938.72"
+      "closing": "2069.72"
     },
     {
       "date": "2027-01-20",
-      "closing": "2938.72"
+      "closing": "2069.72"
     },
     {
       "date": "2027-01-21",
-      "closing": "2938.72"
+      "closing": "2069.72"
     },
     {
       "date": "2027-01-22",
-      "closing": "3719.72"
+      "closing": "2850.72"
     },
     {
       "date": "2027-01-23",
-      "closing": "3698.41"
+      "closing": "2829.41"
     },
     {
       "date": "2027-01-24",
-      "closing": "2208.29"
+      "closing": "1339.29"
     },
     {
       "date": "2027-01-25",
-      "closing": "406.67"
+      "closing": "-462.33"
     },
     {
       "date": "2027-01-26",
-      "closing": "406.67"
+      "closing": "-462.33"
     },
     {
       "date": "2027-01-27",
-      "closing": "321.89"
+      "closing": "-547.11"
     },
     {
       "date": "2027-01-28",
-      "closing": "321.89"
+      "closing": "-547.11"
     },
     {
       "date": "2027-01-29",
-      "closing": "3986.39"
+      "closing": "3117.39"
     },
     {
       "date": "2027-01-30",
-      "closing": "3986.39"
+      "closing": "3117.39"
     },
     {
       "date": "2027-01-31",
-      "closing": "3576.53"
+      "closing": "2707.53"
     },
     {
       "date": "2027-02-01",
-      "closing": "3576.53"
+      "closing": "2707.53"
     },
     {
       "date": "2027-02-02",
-      "closing": "3576.53"
+      "closing": "2707.53"
     },
     {
       "date": "2027-02-03",
-      "closing": "3398.25"
+      "closing": "2529.25"
     },
     {
       "date": "2027-02-04",
-      "closing": "3054.55"
+      "closing": "2185.55"
     },
     {
       "date": "2027-02-05",
-      "closing": "3923.55"
+      "closing": "3054.55"
     },
     {
       "date": "2027-02-06",
-      "closing": "3535.31"
+      "closing": "2666.31"
     },
     {
       "date": "2027-02-07",
-      "closing": "3125.45"
+      "closing": "2256.45"
     },
     {
       "date": "2027-02-08",
-      "closing": "1173.83"
+      "closing": "304.83"
     },
     {
       "date": "2027-02-09",
-      "closing": "1173.83"
+      "closing": "304.83"
     },
     {
       "date": "2027-02-10",
-      "closing": "1173.83"
+      "closing": "304.83"
     },
     {
       "date": "2027-02-11",
-      "closing": "712.52"
+      "closing": "-156.48"
     },
     {
       "date": "2027-02-12",
-      "closing": "3960.64"
+      "closing": "3091.64"
     },
     {
       "date": "2027-02-13",
-      "closing": "3960.64"
+      "closing": "3091.64"
     },
     {
       "date": "2027-02-14",
-      "closing": "3450.78"
+      "closing": "2581.78"
     },
     {
       "date": "2027-02-15",
-      "closing": "2889.78"
+      "closing": "2020.78"
     },
     {
       "date": "2027-02-16",
-      "closing": "2889.78"
+      "closing": "2020.78"
     },
     {
       "date": "2027-02-17",
-      "closing": "2590.78"
+      "closing": "1721.78"
     },
     {
       "date": "2027-02-18",
-      "closing": "1932.59"
+      "closing": "1063.59"
     },
     {
       "date": "2027-02-19",
-      "closing": "2584.59"
+      "closing": "1715.59"
     },
     {
       "date": "2027-02-20",
-      "closing": "2584.59"
+      "closing": "1715.59"
     },
     {
       "date": "2027-02-21",
-      "closing": "2174.73"
+      "closing": "1305.73"
     },
     {
       "date": "2027-02-22",
-      "closing": "285.11"
+      "closing": "-583.89"
+    },
+    {
+      "date": "2027-02-23",
+      "closing": "-605.20"
     }
   ],
-  "risks": [],
+  "risks": [
+    {
+      "id": "secured_payment:mortgage:2027-01-25",
+      "type": "secured_payment",
+      "severity": "critical",
+      "title": "Mortgage may not clear",
+      "detail": "Mortgage of $1,801.62 is due Mon 25 Jan with only $1,339.29 available that day.",
+      "amount": "462.33",
+      "when": "2027-01-25"
+    },
+    {
+      "id": "negative_balance:2027-01-25",
+      "type": "negative_balance",
+      "severity": "critical",
+      "title": "Balance goes negative Mon 25 Jan",
+      "detail": "Projected -$462.33 on Mon 25 Jan. Lowest point is -$605.20 on Tue 23 Feb.",
+      "amount": "605.20",
+      "when": "2027-01-25"
+    },
+    {
+      "id": "large_payment:mortgage:2027-01-25",
+      "type": "large_payment",
+      "severity": "high",
+      "title": "Mortgage $1,801.62 may be short",
+      "detail": "Mortgage of $1,801.62 is due Mon 25 Jan against a projected opening balance of $1,339.29.",
+      "amount": "462.33",
+      "when": "2027-01-25"
+    }
+  ],
   "plan": {
-    "summary": "No shortfall to solve.",
-    "shortfall": "0.00",
-    "problem_day": null,
-    "candidates": [],
+    "summary": "Deferring Culligan $307.70, Lowes $126.00, Home Depot $100.00, TJX Rewards $36.00, Netflix $21.31, NJ Total Select 2of4 $517.50 before 25 Jan frees $1,108.51 and covers the $605.20 shortfall.",
+    "shortfall": "605.20",
+    "problem_day": "2027-01-25",
+    "candidates": [
+      {
+        "name": "Culligan",
+        "amount": "307.70",
+        "date": "2027-01-04",
+        "tier": 5
+      },
+      {
+        "name": "Lowes",
+        "amount": "126.00",
+        "date": "2027-01-18",
+        "tier": 5
+      },
+      {
+        "name": "Home Depot",
+        "amount": "100.00",
+        "date": "2027-01-14",
+        "tier": 5
+      },
+      {
+        "name": "TJX Rewards",
+        "amount": "36.00",
+        "date": "2027-01-04",
+        "tier": 5
+      },
+      {
+        "name": "Netflix",
+        "amount": "21.31",
+        "date": "2027-01-23",
+        "tier": 5
+      },
+      {
+        "name": "NJ Total Select 2of4",
+        "amount": "517.50",
+        "date": "2027-01-12",
+        "tier": 4
+      }
+    ],
     "covered": true
   },
   "deferral_window": [
@@ -1200,20 +1252,6 @@
   ],
   "income": [
     {
-      "id": "unemployment",
-      "name": "NJ unemployment",
-      "amount": "869.00",
-      "due_day": null,
-      "frequency": "weekly",
-      "next_date": "2026-12-25",
-      "tier": 5,
-      "active": true,
-      "variable": false,
-      "needs_review": true,
-      "source": "household",
-      "note": "Added 11 Sep 2026. Replaces the weekly Insight Global payroll, which ended. $869/week as stated by the household. ANCHOR IS AN ASSUMPTION: set to 18 Sep 2026 so the first modelled payment falls after today's entered balance rather than on top of it. Correct the anchor to the real payment weekday onc"
-    },
-    {
       "id": "leslie-payroll",
       "name": "Leslie payroll",
       "amount": "2957.39",
@@ -1226,6 +1264,20 @@
       "needs_review": true,
       "source": "household",
       "note": "Added 11 Sep 2026: Leslie has returned to work, $2,957.39 every two weeks. ANCHOR IS AN ASSUMPTION: the placeholder first cheque was dated 11 Sep 2026, so the first full modelled pay is set two weeks later, 25 Sep 2026. That also keeps it off today, whose deposit is already inside the entered balanc"
+    },
+    {
+      "id": "unemployment",
+      "name": "NJ unemployment",
+      "amount": "869.00",
+      "due_day": null,
+      "frequency": "weekly",
+      "next_date": "2027-01-01",
+      "tier": 5,
+      "active": true,
+      "variable": false,
+      "needs_review": true,
+      "source": "household",
+      "note": "Added 11 Sep 2026. Replaces the weekly Insight Global payroll, which ended. $869/week as stated by the household. ANCHOR IS AN ASSUMPTION: set to 18 Sep 2026 so the first modelled payment falls after today's entered balance rather than on top of it. Correct the anchor to the real payment weekday onc"
     },
     {
       "id": "boe-payroll",

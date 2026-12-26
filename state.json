@@ -83,7 +83,32 @@
       "date": "2026-09-11"
     }
   ],
-  "risks": {},
+  "risks": {
+    "secured_payment:mortgage:2027-01-25": {
+      "type": "secured_payment",
+      "severity": "critical",
+      "amount": "462.33",
+      "when": "2027-01-25",
+      "first_seen": "2026-12-26T11:45:11.714233-05:00",
+      "last_seen": "2026-12-26T11:45:11.714233-05:00"
+    },
+    "negative_balance:2027-01-25": {
+      "type": "negative_balance",
+      "severity": "critical",
+      "amount": "605.20",
+      "when": "2027-01-25",
+      "first_seen": "2026-12-26T11:45:11.714233-05:00",
+      "last_seen": "2026-12-26T11:45:11.714233-05:00"
+    },
+    "large_payment:mortgage:2027-01-25": {
+      "type": "large_payment",
+      "severity": "high",
+      "amount": "462.33",
+      "when": "2027-01-25",
+      "first_seen": "2026-12-26T11:45:11.714233-05:00",
+      "last_seen": "2026-12-26T11:45:11.714233-05:00"
+    }
+  },
   "last_daily_sent": "2026-08-31T14:19:49.288583-04:00",
   "_migrated_from": {
     "last_run_iso": "2026-08-10T14:34:07.133815-04:00",
