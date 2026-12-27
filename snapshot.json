@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-26T19:14:09.007914-05:00",
-  "today": "2026-12-26",
+  "generated_at": "2026-12-27T12:14:53.805054-05:00",
+  "today": "2026-12-27",
   "balance": "3598.18",
   "balance_is_fresh": false,
   "balance_entered_at": null,
-  "end_of_day": "3598.18",
+  "end_of_day": "3103.54",
   "end_of_week": "3103.54",
   "end_of_month": "1140.03",
   "week_end": "2026-12-27",
-  "minimum_balance": "-605.20",
-  "minimum_date": "2027-02-23",
-  "shortfall": "605.20",
+  "minimum_balance": "-1685.46",
+  "minimum_date": "2027-02-24",
+  "shortfall": "1685.46",
   "allowance": "0.00",
   "discretionary": {
-    "safe": "388.38",
+    "safe": "-462.33",
     "explain": [
       [
         "Balance now",
@@ -25,33 +25,55 @@
       ],
       [
         "Bills over the next 30 days",
-        "-11649.67"
+        "-13451.29"
       ],
       [
-        "Where that ends up, 24 Jan",
-        "1339.29"
+        "Where that ends up, 25 Jan",
+        "-462.33"
       ],
       [
-        "Lowest point along the way, 14 Jan",
-        "388.38"
+        "Lowest point along the way, 25 Jan",
+        "-462.33"
       ],
       [
         "Available to spend",
-        "388.38"
+        "-462.33"
       ]
     ],
-    "headroom": "388.38",
-    "headroom_day": "2027-01-14",
-    "per_day": "19.42",
-    "per_day_day": "2027-01-14",
+    "headroom": "-462.33",
+    "headroom_day": "2027-01-25",
+    "per_day": "-15.41",
+    "per_day_day": "2027-01-25",
     "window_days": 30,
-    "window_end": "2027-01-24",
+    "window_end": "2027-01-25",
     "components": {
       "balance": "3598.18",
-      "window_end": "2027-01-24"
+      "window_end": "2027-01-25"
     }
   },
-  "today_bills": [],
+  "today_bills": [
+    {
+      "name": "Groceries",
+      "amount": "319.09",
+      "tier": 2,
+      "autopay": false,
+      "deferred": false
+    },
+    {
+      "name": "Fuel",
+      "amount": "90.77",
+      "tier": 2,
+      "autopay": false,
+      "deferred": false
+    },
+    {
+      "name": "Barclay Old Navy",
+      "amount": "84.78",
+      "tier": 3,
+      "autopay": true,
+      "deferred": false
+    }
+  ],
   "today_income": [],
   "this_week": [
     {
@@ -152,10 +174,6 @@
     }
   ],
   "curve": [
-    {
-      "date": "2026-12-26",
-      "closing": "3598.18"
-    },
     {
       "date": "2026-12-27",
       "closing": "3103.54"
@@ -391,6 +409,10 @@
     {
       "date": "2027-02-23",
       "closing": "-605.20"
+    },
+    {
+      "date": "2027-02-24",
+      "closing": "-1685.46"
     }
   ],
   "risks": [
@@ -408,9 +430,18 @@
       "type": "negative_balance",
       "severity": "critical",
       "title": "Balance goes negative Mon 25 Jan",
-      "detail": "Projected -$462.33 on Mon 25 Jan. Lowest point is -$605.20 on Tue 23 Feb.",
-      "amount": "605.20",
+      "detail": "Projected -$462.33 on Mon 25 Jan. Lowest point is -$1,685.46 on Wed 24 Feb.",
+      "amount": "1685.46",
       "when": "2027-01-25"
+    },
+    {
+      "id": "secured_payment:car-payment:2027-02-24",
+      "type": "secured_payment",
+      "severity": "critical",
+      "title": "Kia may not clear",
+      "detail": "Kia of $742.65 is due Wed 24 Feb with only -$605.20 available that day.",
+      "amount": "742.65",
+      "when": "2027-02-24"
     },
     {
       "id": "large_payment:mortgage:2027-01-25",
@@ -420,11 +451,20 @@
       "detail": "Mortgage of $1,801.62 is due Mon 25 Jan against a projected opening balance of $1,339.29.",
       "amount": "462.33",
       "when": "2027-01-25"
+    },
+    {
+      "id": "discretionary:2027-01-25",
+      "type": "discretionary",
+      "severity": "medium",
+      "title": "Nothing available to spend: -$462.33",
+      "detail": "Over the next 30 days the balance reaches -$462.33 on Mon 25 Jan. That is bills and income only — no everyday spending is counted in it, so anything spent makes it worse by that much.",
+      "amount": "462.33",
+      "when": "2027-01-25"
     }
   ],
   "plan": {
-    "summary": "Deferring Culligan $307.70, Lowes $126.00, Home Depot $100.00, TJX Rewards $36.00, Netflix $21.31, NJ Total Select 2of4 $517.50 before 25 Jan frees $1,108.51 and covers the $605.20 shortfall.",
-    "shortfall": "605.20",
+    "summary": "Deferring Culligan $307.70, Lowes $126.00, Home Depot $100.00, TJX Rewards $36.00, Netflix $21.31, NJ Total Select 2of4 $517.50, Loew & Patel braces $400.00, Republic trash Q1 $177.30 before 25 Jan frees $1,685.81 and covers the $1,685.46 shortfall.",
+    "shortfall": "1685.46",
     "problem_day": "2027-01-25",
     "candidates": [
       {
@@ -461,6 +501,18 @@
         "name": "NJ Total Select 2of4",
         "amount": "517.50",
         "date": "2027-01-12",
+        "tier": 4
+      },
+      {
+        "name": "Loew & Patel braces",
+        "amount": "400.00",
+        "date": "2027-01-15",
+        "tier": 4
+      },
+      {
+        "name": "Republic trash Q1",
+        "amount": "177.30",
+        "date": "2027-01-07",
         "tier": 4
       }
     ],
