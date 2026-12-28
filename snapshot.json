@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-27T19:24:32.797149-05:00",
-  "today": "2026-12-27",
+  "generated_at": "2026-12-28T16:18:44.226960-05:00",
+  "today": "2026-12-28",
   "balance": "3598.18",
   "balance_is_fresh": false,
   "balance_entered_at": null,
-  "end_of_day": "3103.54",
-  "end_of_week": "3103.54",
-  "end_of_month": "1140.03",
-  "week_end": "2026-12-27",
-  "minimum_balance": "-1685.46",
+  "end_of_day": "1796.56",
+  "end_of_week": "4871.64",
+  "end_of_month": "1634.67",
+  "week_end": "2027-01-03",
+  "minimum_balance": "-1190.82",
   "minimum_date": "2027-02-24",
-  "shortfall": "1685.46",
+  "shortfall": "1190.82",
   "allowance": "0.00",
   "discretionary": {
-    "safe": "-462.33",
+    "safe": "32.31",
     "explain": [
       [
         "Balance now",
@@ -25,94 +25,88 @@
       ],
       [
         "Bills over the next 30 days",
-        "-13451.29"
+        "-12956.65"
       ],
       [
-        "Where that ends up, 25 Jan",
-        "-462.33"
+        "Where that ends up, 26 Jan",
+        "32.31"
       ],
       [
         "Lowest point along the way, 25 Jan",
-        "-462.33"
+        "32.31"
       ],
       [
         "Available to spend",
-        "-462.33"
+        "32.31"
       ]
     ],
-    "headroom": "-462.33",
+    "headroom": "32.31",
     "headroom_day": "2027-01-25",
-    "per_day": "-15.41",
-    "per_day_day": "2027-01-25",
+    "per_day": "1.08",
+    "per_day_day": "2027-01-26",
     "window_days": 30,
-    "window_end": "2027-01-25",
+    "window_end": "2027-01-26",
     "components": {
       "balance": "3598.18",
-      "window_end": "2027-01-25"
+      "window_end": "2027-01-26"
     }
   },
   "today_bills": [
     {
-      "name": "Groceries",
-      "amount": "319.09",
-      "tier": 2,
+      "name": "Mortgage",
+      "amount": "1801.62",
+      "tier": 1,
       "autopay": false,
-      "deferred": false
-    },
-    {
-      "name": "Fuel",
-      "amount": "90.77",
-      "tier": 2,
-      "autopay": false,
-      "deferred": false
-    },
-    {
-      "name": "Barclay Old Navy",
-      "amount": "84.78",
-      "tier": 3,
-      "autopay": true,
       "deferred": false
     }
   ],
   "today_income": [],
   "this_week": [
     {
-      "date": "2026-12-27",
-      "name": "Groceries",
-      "amount": "319.09",
-      "direction": "out",
-      "tier": 2,
-      "deferred": false
-    },
-    {
-      "date": "2026-12-27",
-      "name": "Fuel",
-      "amount": "90.77",
-      "direction": "out",
-      "tier": 2,
-      "deferred": false
-    },
-    {
-      "date": "2026-12-27",
-      "name": "Barclay Old Navy",
-      "amount": "84.78",
-      "direction": "out",
-      "tier": 3,
-      "deferred": false
-    }
-  ],
-  "upcoming": [
-    {
       "date": "2026-12-28",
       "name": "Mortgage",
       "amount": "1801.62",
+      "direction": "out",
       "tier": 1,
+      "deferred": false
+    },
+    {
+      "date": "2026-12-29",
+      "name": "Xfinity Mobile",
+      "amount": "88.82",
+      "direction": "out",
+      "tier": 2,
+      "deferred": false
+    },
+    {
+      "date": "2026-12-29",
+      "name": "Affirm",
+      "amount": "73.07",
+      "direction": "out",
+      "tier": 3,
+      "deferred": false
+    },
+    {
+      "date": "2027-01-01",
+      "name": "Leslie payroll",
+      "amount": "2957.39",
+      "direction": "in",
+      "tier": 0,
+      "deferred": false
+    },
+    {
+      "date": "2027-01-01",
+      "name": "NJ unemployment",
+      "amount": "869.00",
+      "direction": "in",
+      "tier": 0,
       "deferred": false
     },
     {
       "date": "2027-01-03",
       "name": "Groceries",
       "amount": "319.09",
+      "direction": "out",
       "tier": 2,
       "deferred": false
     },
@@ -120,9 +114,20 @@
       "date": "2027-01-03",
       "name": "JCP&L / FirstEnergy",
       "amount": "179.56",
+      "direction": "out",
       "tier": 2,
       "deferred": false
     },
+    {
+      "date": "2027-01-03",
+      "name": "Fuel",
+      "amount": "90.77",
+      "direction": "out",
+      "tier": 2,
+      "deferred": false
+    }
+  ],
+  "upcoming": [
     {
       "date": "2027-01-06",
       "name": "One Main loan",
@@ -171,301 +176,313 @@
       "amount": "517.50",
       "tier": 4,
       "deferred": false
+    },
+    {
+      "date": "2027-01-12",
+      "name": "Hanover Auto",
+      "amount": "513.27",
+      "tier": 2,
+      "deferred": false
+    },
+    {
+      "date": "2027-01-15",
+      "name": "Loew & Patel braces",
+      "amount": "400.00",
+      "tier": 4,
+      "deferred": false
+    },
+    {
+      "date": "2027-01-15",
+      "name": "Upstart debt consol",
+      "amount": "161.00",
+      "tier": 3,
+      "deferred": false
     }
   ],
   "curve": [
     {
-      "date": "2026-12-27",
-      "closing": "3103.54"
-    },
-    {
       "date": "2026-12-28",
-      "closing": "1301.92"
+      "closing": "1796.56"
     },
     {
       "date": "2026-12-29",
-      "closing": "1140.03"
+      "closing": "1634.67"
     },
     {
       "date": "2026-12-30",
-      "closing": "1140.03"
+      "closing": "1634.67"
     },
     {
       "date": "2026-12-31",
-      "closing": "1140.03"
+      "closing": "1634.67"
     },
     {
       "date": "2027-01-01",
-      "closing": "4966.42"
+      "closing": "5461.06"
     },
     {
       "date": "2027-01-02",
-      "closing": "4966.42"
+      "closing": "5461.06"
     },
     {
       "date": "2027-01-03",
-      "closing": "4377.00"
+      "closing": "4871.64"
     },
     {
       "date": "2027-01-04",
-      "closing": "4033.30"
+      "closing": "4527.94"
     },
     {
       "date": "2027-01-05",
-      "closing": "4033.30"
+      "closing": "4527.94"
     },
     {
       "date": "2027-01-06",
-      "closing": "3645.06"
+      "closing": "4139.70"
     },
     {
       "date": "2027-01-07",
-      "closing": "3467.76"
+      "closing": "3962.40"
     },
     {
       "date": "2027-01-08",
-      "closing": "4186.76"
+      "closing": "4681.40"
     },
     {
       "date": "2027-01-09",
-      "closing": "4186.76"
+      "closing": "4681.40"
     },
     {
       "date": "2027-01-10",
-      "closing": "3776.90"
+      "closing": "4271.54"
     },
     {
       "date": "2027-01-11",
-      "closing": "1584.15"
+      "closing": "2078.79"
     },
     {
       "date": "2027-01-12",
-      "closing": "488.38"
+      "closing": "983.02"
     },
     {
       "date": "2027-01-13",
-      "closing": "488.38"
+      "closing": "983.02"
     },
     {
       "date": "2027-01-14",
-      "closing": "388.38"
+      "closing": "883.02"
     },
     {
       "date": "2027-01-15",
-      "closing": "3653.77"
+      "closing": "4148.41"
     },
     {
       "date": "2027-01-16",
-      "closing": "3653.77"
+      "closing": "4148.41"
     },
     {
       "date": "2027-01-17",
-      "closing": "2944.91"
+      "closing": "3439.55"
     },
     {
       "date": "2027-01-18",
-      "closing": "2286.72"
+      "closing": "2781.36"
     },
     {
       "date": "2027-01-19",
-      "closing": "2069.72"
+      "closing": "2564.36"
     },
     {
       "date": "2027-01-20",
-      "closing": "2069.72"
+      "closing": "2564.36"
     },
     {
       "date": "2027-01-21",
-      "closing": "2069.72"
+      "closing": "2564.36"
     },
     {
       "date": "2027-01-22",
-      "closing": "2850.72"
+      "closing": "3345.36"
     },
     {
       "date": "2027-01-23",
-      "closing": "2829.41"
+      "closing": "3324.05"
     },
     {
       "date": "2027-01-24",
-      "closing": "1339.29"
+      "closing": "1833.93"
     },
     {
       "date": "2027-01-25",
-      "closing": "-462.33"
+      "closing": "32.31"
     },
     {
       "date": "2027-01-26",
-      "closing": "-462.33"
+      "closing": "32.31"
     },
     {
       "date": "2027-01-27",
-      "closing": "-547.11"
+      "closing": "-52.47"
     },
     {
       "date": "2027-01-28",
-      "closing": "-547.11"
+      "closing": "-52.47"
     },
     {
       "date": "2027-01-29",
-      "closing": "3117.39"
+      "closing": "3612.03"
     },
     {
       "date": "2027-01-30",
-      "closing": "3117.39"
+      "closing": "3612.03"
     },
     {
       "date": "2027-01-31",
-      "closing": "2707.53"
+      "closing": "3202.17"
     },
     {
       "date": "2027-02-01",
-      "closing": "2707.53"
+      "closing": "3202.17"
     },
     {
       "date": "2027-02-02",
-      "closing": "2707.53"
+      "closing": "3202.17"
     },
     {
       "date": "2027-02-03",
-      "closing": "2529.25"
+      "closing": "3023.89"
     },
     {
       "date": "2027-02-04",
-      "closing": "2185.55"
+      "closing": "2680.19"
     },
     {
       "date": "2027-02-05",
-      "closing": "3054.55"
+      "closing": "3549.19"
     },
     {
       "date": "2027-02-06",
-      "closing": "2666.31"
+      "closing": "3160.95"
     },
     {
       "date": "2027-02-07",
-      "closing": "2256.45"
+      "closing": "2751.09"
     },
     {
       "date": "2027-02-08",
-      "closing": "304.83"
+      "closing": "799.47"
     },
     {
       "date": "2027-02-09",
-      "closing": "304.83"
+      "closing": "799.47"
     },
     {
       "date": "2027-02-10",
-      "closing": "304.83"
+      "closing": "799.47"
     },
     {
       "date": "2027-02-11",
-      "closing": "-156.48"
+      "closing": "338.16"
     },
     {
       "date": "2027-02-12",
-      "closing": "3091.64"
+      "closing": "3586.28"
     },
     {
       "date": "2027-02-13",
-      "closing": "3091.64"
+      "closing": "3586.28"
     },
     {
       "date": "2027-02-14",
-      "closing": "2581.78"
+      "closing": "3076.42"
     },
     {
       "date": "2027-02-15",
-      "closing": "2020.78"
+      "closing": "2515.42"
     },
     {
       "date": "2027-02-16",
-      "closing": "2020.78"
+      "closing": "2515.42"
     },
     {
       "date": "2027-02-17",
-      "closing": "1721.78"
+      "closing": "2216.42"
     },
     {
       "date": "2027-02-18",
-      "closing": "1063.59"
+      "closing": "1558.23"
     },
     {
       "date": "2027-02-19",
-      "closing": "1715.59"
+      "closing": "2210.23"
     },
     {
       "date": "2027-02-20",
-      "closing": "1715.59"
+      "closing": "2210.23"
     },
     {
       "date": "2027-02-21",
-      "closing": "1305.73"
+      "closing": "1800.37"
     },
     {
       "date": "2027-02-22",
-      "closing": "-583.89"
+      "closing": "-89.25"
     },
     {
       "date": "2027-02-23",
-      "closing": "-605.20"
+      "closing": "-110.56"
     },
     {
       "date": "2027-02-24",
-      "closing": "-1685.46"
+      "closing": "-1190.82"
+    },
+    {
+      "date": "2027-02-25",
+      "closing": "-1190.82"
     }
   ],
   "risks": [
     {
-      "id": "secured_payment:mortgage:2027-01-25",
+      "id": "negative_balance:2027-01-27",
+      "type": "negative_balance",
+      "severity": "critical",
+      "title": "Balance goes negative Wed 27 Jan",
+      "detail": "Projected -$52.47 on Wed 27 Jan. Lowest point is -$1,190.82 on Wed 24 Feb.",
+      "amount": "1190.82",
+      "when": "2027-01-27"
+    },
+    {
+      "id": "secured_payment:mortgage:2027-02-22",
       "type": "secured_payment",
       "severity": "critical",
       "title": "Mortgage may not clear",
-      "detail": "Mortgage of $1,801.62 is due Mon 25 Jan with only $1,339.29 available that day.",
-      "amount": "462.33",
-      "when": "2027-01-25"
-    },
-    {
-      "id": "negative_balance:2027-01-25",
-      "type": "negative_balance",
-      "severity": "critical",
-      "title": "Balance goes negative Mon 25 Jan",
-      "detail": "Projected -$462.33 on Mon 25 Jan. Lowest point is -$1,685.46 on Wed 24 Feb.",
-      "amount": "1685.46",
-      "when": "2027-01-25"
+      "detail": "Mortgage of $1,801.62 is due Mon 22 Feb with only $1,800.37 available that day.",
+      "amount": "1.25",
+      "when": "2027-02-22"
     },
     {
       "id": "secured_payment:car-payment:2027-02-24",
       "type": "secured_payment",
       "severity": "critical",
       "title": "Kia may not clear",
-      "detail": "Kia of $742.65 is due Wed 24 Feb with only -$605.20 available that day.",
+      "detail": "Kia of $742.65 is due Wed 24 Feb with only -$110.56 available that day.",
       "amount": "742.65",
       "when": "2027-02-24"
     },
     {
-      "id": "large_payment:mortgage:2027-01-25",
+      "id": "large_payment:mortgage:2027-02-22",
       "type": "large_payment",
       "severity": "high",
       "title": "Mortgage $1,801.62 may be short",
-      "detail": "Mortgage of $1,801.62 is due Mon 25 Jan against a projected opening balance of $1,339.29.",
-      "amount": "462.33",
-      "when": "2027-01-25"
-    },
-    {
-      "id": "discretionary:2027-01-25",
-      "type": "discretionary",
-      "severity": "medium",
-      "title": "Nothing available to spend: -$462.33",
-      "detail": "Over the next 30 days the balance reaches -$462.33 on Mon 25 Jan. That is bills and income only — no everyday spending is counted in it, so anything spent makes it worse by that much.",
-      "amount": "462.33",
-      "when": "2027-01-25"
+      "detail": "Mortgage of $1,801.62 is due Mon 22 Feb against a projected opening balance of $1,800.37.",
+      "amount": "1.25",
+      "when": "2027-02-22"
     }
   ],
   "plan": {
-    "summary": "Deferring Culligan $307.70, Lowes $126.00, Home Depot $100.00, TJX Rewards $36.00, Netflix $21.31, NJ Total Select 2of4 $517.50, Loew & Patel braces $400.00, Republic trash Q1 $177.30 before 25 Jan frees $1,685.81 and covers the $1,685.46 shortfall.",
-    "shortfall": "1685.46",
-    "problem_day": "2027-01-25",
+    "summary": "Deferring Culligan $307.70, Lowes $126.00, Home Depot $100.00, TJX Rewards $36.00, Netflix $21.31, NJ Total Select 2of4 $517.50, Loew & Patel braces $400.00 before 27 Jan frees $1,508.51 and covers the $1,190.82 shortfall.",
+    "shortfall": "1190.82",
+    "problem_day": "2027-01-27",
     "candidates": [
       {
         "name": "Culligan",
@@ -508,50 +525,11 @@
         "amount": "400.00",
         "date": "2027-01-15",
         "tier": 4
-      },
-      {
-        "name": "Republic trash Q1",
-        "amount": "177.30",
-        "date": "2027-01-07",
-        "tier": 4
       }
     ],
     "covered": true
   },
   "deferral_window": [
-    {
-      "id": "groceries",
-      "name": "Groceries",
-      "date": "2026-12-27",
-      "amount": "319.09",
-      "tier": 2,
-      "deferrable": false,
-      "secured": false,
-      "deferred": false,
-      "in_week": true
-    },
-    {
-      "id": "fuel",
-      "name": "Fuel",
-      "date": "2026-12-27",
-      "amount": "90.77",
-      "tier": 2,
-      "deferrable": false,
-      "secured": false,
-      "deferred": false,
-      "in_week": true
-    },
-    {
-      "id": "barclay-oldnavy",
-      "name": "Barclay Old Navy",
-      "date": "2026-12-27",
-      "amount": "84.78",
-      "tier": 3,
-      "deferrable": true,
-      "secured": false,
-      "deferred": false,
-      "in_week": true
-    },
     {
       "id": "mortgage",
       "name": "Mortgage",
@@ -561,7 +539,7 @@
       "deferrable": false,
       "secured": true,
       "deferred": false,
-      "in_week": false
+      "in_week": true
     },
     {
       "id": "xfinity-mobile",
@@ -572,7 +550,7 @@
       "deferrable": true,
       "secured": false,
       "deferred": false,
-      "in_week": false
+      "in_week": true
     },
     {
       "id": "affirm",
@@ -583,7 +561,7 @@
       "deferrable": true,
       "secured": false,
       "deferred": false,
-      "in_week": false
+      "in_week": true
     },
     {
       "id": "groceries",
@@ -594,7 +572,7 @@
       "deferrable": false,
       "secured": false,
       "deferred": false,
-      "in_week": false
+      "in_week": true
     },
     {
       "id": "electric",
@@ -605,7 +583,7 @@
       "deferrable": false,
       "secured": false,
       "deferred": false,
-      "in_week": false
+      "in_week": true
     },
     {
       "id": "fuel",
@@ -616,7 +594,7 @@
       "deferrable": false,
       "secured": false,
       "deferred": false,
-      "in_week": false
+      "in_week": true
     },
     {
       "id": "culligan",
@@ -694,53 +672,154 @@
       "secured": false,
       "deferred": false,
       "in_week": false
+    },
+    {
+      "id": "mortgage",
+      "name": "Mortgage",
+      "date": "2027-01-11",
+      "amount": "1801.62",
+      "tier": 1,
+      "deferrable": false,
+      "secured": true,
+      "deferred": false,
+      "in_week": false
+    },
+    {
+      "id": "gas-utility",
+      "name": "Elizabethtown Gas",
+      "date": "2027-01-11",
+      "amount": "370.38",
+      "tier": 2,
+      "deferrable": false,
+      "secured": false,
+      "deferred": false,
+      "in_week": false
+    },
+    {
+      "id": "tmobile-lia",
+      "name": "T-Mobile Lia",
+      "date": "2027-01-11",
+      "amount": "20.75",
+      "tier": 2,
+      "deferrable": true,
+      "secured": false,
+      "deferred": false,
+      "in_week": false
+    },
+    {
+      "id": "lacrosse-2627-inst-2",
+      "name": "NJ Total Select 2of4",
+      "date": "2027-01-12",
+      "amount": "517.50",
+      "tier": 4,
+      "deferrable": true,
+      "secured": false,
+      "deferred": false,
+      "in_week": false
+    },
+    {
+      "id": "auto-insurance",
+      "name": "Hanover Auto",
+      "date": "2027-01-12",
+      "amount": "513.27",
+      "tier": 2,
+      "deferrable": false,
+      "secured": false,
+      "deferred": false,
+      "in_week": false
+    },
+    {
+      "id": "comenity",
+      "name": "Comenity",
+      "date": "2027-01-12",
+      "amount": "65.00",
+      "tier": 3,
+      "deferrable": true,
+      "secured": false,
+      "deferred": false,
+      "in_week": false
+    },
+    {
+      "id": "home-depot",
+      "name": "Home Depot",
+      "date": "2027-01-14",
+      "amount": "100.00",
+      "tier": 5,
+      "deferrable": true,
+      "secured": false,
+      "deferred": false,
+      "in_week": false
+    },
+    {
+      "id": "loew-patel-braces",
+      "name": "Loew & Patel braces",
+      "date": "2027-01-15",
+      "amount": "400.00",
+      "tier": 4,
+      "deferrable": true,
+      "secured": false,
+      "deferred": false,
+      "in_week": false
+    },
+    {
+      "id": "upstart-debt-consolidation",
+      "name": "Upstart debt consol",
+      "date": "2027-01-15",
+      "amount": "161.00",
+      "tier": 3,
+      "deferrable": false,
+      "secured": false,
+      "deferred": false,
+      "in_week": false
+    },
+    {
+      "id": "groceries",
+      "name": "Groceries",
+      "date": "2027-01-17",
+      "amount": "319.09",
+      "tier": 2,
+      "deferrable": false,
+      "secured": false,
+      "deferred": false,
+      "in_week": false
+    },
+    {
+      "id": "capital-one",
+      "name": "Capital One CC",
+      "date": "2027-01-17",
+      "amount": "163.00",
+      "tier": 3,
+      "deferrable": true,
+      "secured": false,
+      "deferred": false,
+      "in_week": false
+    },
+    {
+      "id": "chase-amazon",
+      "name": "Chase CC Amazon",
+      "date": "2027-01-17",
+      "amount": "136.00",
+      "tier": 3,
+      "deferrable": true,
+      "secured": false,
+      "deferred": false,
+      "in_week": false
+    },
+    {
+      "id": "fuel",
+      "name": "Fuel",
+      "date": "2027-01-17",
+      "amount": "90.77",
+      "tier": 2,
+      "deferrable": false,
+      "secured": false,
+      "deferred": false,
+      "in_week": false
     }
   ],
   "deferred_total": "0.00",
   "lookahead_days": 14,
   "bills": [
-    {
-      "id": "barclay-oldnavy",
-      "name": "Barclay Old Navy",
-      "amount": "60.74",
-      "due_day": 27,
-      "frequency": "monthly",
-      "next_date": "2026-12-27",
-      "tier": 3,
-      "active": true,
-      "variable": true,
-      "needs_review": false,
-      "source": "statement",
-      "note": ""
-    },
-    {
-      "id": "fuel",
-      "name": "Fuel",
-      "amount": "90.77",
-      "due_day": null,
-      "frequency": "weekly",
-      "next_date": "2026-12-27",
-      "tier": 2,
-      "active": true,
-      "variable": true,
-      "needs_review": false,
-      "source": "household",
-      "note": "ACTUAL, not budget. Mean of 69 full weeks is $90.77/wk (median $65.53). The household sheet said $95.48 - close, and slightly high."
-    },
-    {
-      "id": "groceries",
-      "name": "Groceries",
-      "amount": "319.09",
-      "due_day": null,
-      "frequency": "weekly",
-      "next_date": "2026-12-27",
-      "tier": 2,
-      "active": true,
-      "variable": true,
-      "needs_review": false,
-      "source": "household",
-      "note": "ACTUAL, not budget. Mean of 81 full weeks in the statements is $319.09/wk (median $302.15, range $12.78-$791.32). The household sheet said $282.35, under by $36.74/wk. The mean is used rather than the median because under-forecasting an outflow is the direction that causes overdrafts."
-    },
     {
       "id": "mortgage",
       "name": "Mortgage",
@@ -782,6 +861,34 @@
       "needs_review": false,
       "source": "statement",
       "note": ""
+    },
+    {
+      "id": "fuel",
+      "name": "Fuel",
+      "amount": "90.77",
+      "due_day": null,
+      "frequency": "weekly",
+      "next_date": "2027-01-03",
+      "tier": 2,
+      "active": true,
+      "variable": true,
+      "needs_review": false,
+      "source": "household",
+      "note": "ACTUAL, not budget. Mean of 69 full weeks is $90.77/wk (median $65.53). The household sheet said $95.48 - close, and slightly high."
+    },
+    {
+      "id": "groceries",
+      "name": "Groceries",
+      "amount": "319.09",
+      "due_day": null,
+      "frequency": "weekly",
+      "next_date": "2027-01-03",
+      "tier": 2,
+      "active": true,
+      "variable": true,
+      "needs_review": false,
+      "source": "household",
+      "note": "ACTUAL, not budget. Mean of 81 full weeks in the statements is $319.09/wk (median $302.15, range $12.78-$791.32). The household sheet said $282.35, under by $36.74/wk. The mean is used rather than the median because under-forecasting an outflow is the direction that causes overdrafts."
     },
     {
       "id": "electric",
@@ -1146,6 +1253,20 @@
       "needs_review": true,
       "source": "household",
       "note": "Steps up from $86.46 on 24 Sep 2026 per the household. The household said the reduced rate ran 'two months'; if that means it ends after 24 Aug rather than 24 Sep, this start date is a month late and the forecast is optimistic by $251.15 for September. Confirm."
+    },
+    {
+      "id": "barclay-oldnavy",
+      "name": "Barclay Old Navy",
+      "amount": "60.74",
+      "due_day": 27,
+      "frequency": "monthly",
+      "next_date": "2027-01-27",
+      "tier": 3,
+      "active": true,
+      "variable": true,
+      "needs_review": false,
+      "source": "statement",
+      "note": ""
     },
     {
       "id": "lacrosse-2627-inst-3",
