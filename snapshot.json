@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-28T22:18:24.933251-05:00",
-  "today": "2026-12-28",
+  "generated_at": "2026-12-29T13:28:15.440294-05:00",
+  "today": "2026-12-29",
   "balance": "3598.18",
   "balance_is_fresh": false,
   "balance_entered_at": null,
-  "end_of_day": "1796.56",
-  "end_of_week": "4871.64",
-  "end_of_month": "1634.67",
+  "end_of_day": "3436.29",
+  "end_of_week": "6673.26",
+  "end_of_month": "3436.29",
   "week_end": "2027-01-03",
-  "minimum_balance": "-1190.82",
+  "minimum_balance": "610.80",
   "minimum_date": "2027-02-24",
-  "shortfall": "1190.82",
+  "shortfall": "0.00",
   "allowance": "0.00",
   "discretionary": {
-    "safe": "32.31",
+    "safe": "1749.15",
     "explain": [
       [
         "Balance now",
@@ -25,51 +25,50 @@
       ],
       [
         "Bills over the next 30 days",
-        "-12956.65"
+        "-11239.81"
       ],
       [
-        "Where that ends up, 26 Jan",
-        "32.31"
+        "Where that ends up, 27 Jan",
+        "1749.15"
       ],
       [
-        "Lowest point along the way, 25 Jan",
-        "32.31"
+        "Lowest point along the way, 27 Jan",
+        "1749.15"
       ],
       [
         "Available to spend",
-        "32.31"
+        "1749.15"
       ]
     ],
-    "headroom": "32.31",
-    "headroom_day": "2027-01-25",
-    "per_day": "1.08",
-    "per_day_day": "2027-01-26",
+    "headroom": "1749.15",
+    "headroom_day": "2027-01-27",
+    "per_day": "58.31",
+    "per_day_day": "2027-01-27",
     "window_days": 30,
-    "window_end": "2027-01-26",
+    "window_end": "2027-01-27",
     "components": {
       "balance": "3598.18",
-      "window_end": "2027-01-26"
+      "window_end": "2027-01-27"
     }
   },
   "today_bills": [
     {
-      "name": "Mortgage",
-      "amount": "1801.62",
-      "tier": 1,
-      "autopay": false,
+      "name": "Xfinity Mobile",
+      "amount": "88.82",
+      "tier": 2,
+      "autopay": true,
+      "deferred": false
+    },
+    {
+      "name": "Affirm",
+      "amount": "73.07",
+      "tier": 3,
+      "autopay": true,
       "deferred": false
     }
   ],
   "today_income": [],
   "this_week": [
-    {
-      "date": "2026-12-28",
-      "name": "Mortgage",
-      "amount": "1801.62",
-      "direction": "out",
-      "tier": 1,
-      "deferred": false
-    },
     {
       "date": "2026-12-29",
       "name": "Xfinity Mobile",
@@ -201,346 +200,255 @@
   ],
   "curve": [
     {
-      "date": "2026-12-28",
-      "closing": "1796.56"
-    },
-    {
       "date": "2026-12-29",
-      "closing": "1634.67"
+      "closing": "3436.29"
     },
     {
       "date": "2026-12-30",
-      "closing": "1634.67"
+      "closing": "3436.29"
     },
     {
       "date": "2026-12-31",
-      "closing": "1634.67"
+      "closing": "3436.29"
     },
     {
       "date": "2027-01-01",
-      "closing": "5461.06"
+      "closing": "7262.68"
     },
     {
       "date": "2027-01-02",
-      "closing": "5461.06"
+      "closing": "7262.68"
     },
     {
       "date": "2027-01-03",
-      "closing": "4871.64"
+      "closing": "6673.26"
     },
     {
       "date": "2027-01-04",
-      "closing": "4527.94"
+      "closing": "6329.56"
     },
     {
       "date": "2027-01-05",
-      "closing": "4527.94"
+      "closing": "6329.56"
     },
     {
       "date": "2027-01-06",
-      "closing": "4139.70"
+      "closing": "5941.32"
     },
     {
       "date": "2027-01-07",
-      "closing": "3962.40"
+      "closing": "5764.02"
     },
     {
       "date": "2027-01-08",
-      "closing": "4681.40"
+      "closing": "6483.02"
     },
     {
       "date": "2027-01-09",
-      "closing": "4681.40"
+      "closing": "6483.02"
     },
     {
       "date": "2027-01-10",
-      "closing": "4271.54"
+      "closing": "6073.16"
     },
     {
       "date": "2027-01-11",
-      "closing": "2078.79"
+      "closing": "3880.41"
     },
     {
       "date": "2027-01-12",
-      "closing": "983.02"
+      "closing": "2784.64"
     },
     {
       "date": "2027-01-13",
-      "closing": "983.02"
+      "closing": "2784.64"
     },
     {
       "date": "2027-01-14",
-      "closing": "883.02"
+      "closing": "2684.64"
     },
     {
       "date": "2027-01-15",
-      "closing": "4148.41"
+      "closing": "5950.03"
     },
     {
       "date": "2027-01-16",
-      "closing": "4148.41"
+      "closing": "5950.03"
     },
     {
       "date": "2027-01-17",
-      "closing": "3439.55"
+      "closing": "5241.17"
     },
     {
       "date": "2027-01-18",
-      "closing": "2781.36"
+      "closing": "4582.98"
     },
     {
       "date": "2027-01-19",
-      "closing": "2564.36"
+      "closing": "4365.98"
     },
     {
       "date": "2027-01-20",
-      "closing": "2564.36"
+      "closing": "4365.98"
     },
     {
       "date": "2027-01-21",
-      "closing": "2564.36"
+      "closing": "4365.98"
     },
     {
       "date": "2027-01-22",
-      "closing": "3345.36"
+      "closing": "5146.98"
     },
     {
       "date": "2027-01-23",
-      "closing": "3324.05"
+      "closing": "5125.67"
     },
     {
       "date": "2027-01-24",
-      "closing": "1833.93"
+      "closing": "3635.55"
     },
     {
       "date": "2027-01-25",
-      "closing": "32.31"
+      "closing": "1833.93"
     },
     {
       "date": "2027-01-26",
-      "closing": "32.31"
+      "closing": "1833.93"
     },
     {
       "date": "2027-01-27",
-      "closing": "-52.47"
+      "closing": "1749.15"
     },
     {
       "date": "2027-01-28",
-      "closing": "-52.47"
+      "closing": "1749.15"
     },
     {
       "date": "2027-01-29",
-      "closing": "3612.03"
+      "closing": "5413.65"
     },
     {
       "date": "2027-01-30",
-      "closing": "3612.03"
+      "closing": "5413.65"
     },
     {
       "date": "2027-01-31",
-      "closing": "3202.17"
+      "closing": "5003.79"
     },
     {
       "date": "2027-02-01",
-      "closing": "3202.17"
+      "closing": "5003.79"
     },
     {
       "date": "2027-02-02",
-      "closing": "3202.17"
+      "closing": "5003.79"
     },
     {
       "date": "2027-02-03",
-      "closing": "3023.89"
+      "closing": "4825.51"
     },
     {
       "date": "2027-02-04",
-      "closing": "2680.19"
+      "closing": "4481.81"
     },
     {
       "date": "2027-02-05",
-      "closing": "3549.19"
+      "closing": "5350.81"
     },
     {
       "date": "2027-02-06",
-      "closing": "3160.95"
+      "closing": "4962.57"
     },
     {
       "date": "2027-02-07",
-      "closing": "2751.09"
+      "closing": "4552.71"
     },
     {
       "date": "2027-02-08",
-      "closing": "799.47"
+      "closing": "2601.09"
     },
     {
       "date": "2027-02-09",
-      "closing": "799.47"
+      "closing": "2601.09"
     },
     {
       "date": "2027-02-10",
-      "closing": "799.47"
+      "closing": "2601.09"
     },
     {
       "date": "2027-02-11",
-      "closing": "338.16"
+      "closing": "2139.78"
     },
     {
       "date": "2027-02-12",
-      "closing": "3586.28"
+      "closing": "5387.90"
     },
     {
       "date": "2027-02-13",
-      "closing": "3586.28"
+      "closing": "5387.90"
     },
     {
       "date": "2027-02-14",
-      "closing": "3076.42"
+      "closing": "4878.04"
     },
     {
       "date": "2027-02-15",
-      "closing": "2515.42"
+      "closing": "4317.04"
     },
     {
       "date": "2027-02-16",
-      "closing": "2515.42"
+      "closing": "4317.04"
     },
     {
       "date": "2027-02-17",
-      "closing": "2216.42"
+      "closing": "4018.04"
     },
     {
       "date": "2027-02-18",
-      "closing": "1558.23"
+      "closing": "3359.85"
     },
     {
       "date": "2027-02-19",
-      "closing": "2210.23"
+      "closing": "4011.85"
     },
     {
       "date": "2027-02-20",
-      "closing": "2210.23"
+      "closing": "4011.85"
     },
     {
       "date": "2027-02-21",
-      "closing": "1800.37"
+      "closing": "3601.99"
     },
     {
       "date": "2027-02-22",
-      "closing": "-89.25"
+      "closing": "1712.37"
     },
     {
       "date": "2027-02-23",
-      "closing": "-110.56"
+      "closing": "1691.06"
     },
     {
       "date": "2027-02-24",
-      "closing": "-1190.82"
+      "closing": "610.80"
     },
     {
       "date": "2027-02-25",
-      "closing": "-1190.82"
+      "closing": "610.80"
+    },
+    {
+      "date": "2027-02-26",
+      "closing": "4437.19"
     }
   ],
-  "risks": [
-    {
-      "id": "negative_balance:2027-01-27",
-      "type": "negative_balance",
-      "severity": "critical",
-      "title": "Balance goes negative Wed 27 Jan",
-      "detail": "Projected -$52.47 on Wed 27 Jan. Lowest point is -$1,190.82 on Wed 24 Feb.",
-      "amount": "1190.82",
-      "when": "2027-01-27"
-    },
-    {
-      "id": "secured_payment:mortgage:2027-02-22",
-      "type": "secured_payment",
-      "severity": "critical",
-      "title": "Mortgage may not clear",
-      "detail": "Mortgage of $1,801.62 is due Mon 22 Feb with only $1,800.37 available that day.",
-      "amount": "1.25",
-      "when": "2027-02-22"
-    },
-    {
-      "id": "secured_payment:car-payment:2027-02-24",
-      "type": "secured_payment",
-      "severity": "critical",
-      "title": "Kia may not clear",
-      "detail": "Kia of $742.65 is due Wed 24 Feb with only -$110.56 available that day.",
-      "amount": "742.65",
-      "when": "2027-02-24"
-    },
-    {
-      "id": "large_payment:mortgage:2027-02-22",
-      "type": "large_payment",
-      "severity": "high",
-      "title": "Mortgage $1,801.62 may be short",
-      "detail": "Mortgage of $1,801.62 is due Mon 22 Feb against a projected opening balance of $1,800.37.",
-      "amount": "1.25",
-      "when": "2027-02-22"
-    }
-  ],
+  "risks": [],
   "plan": {
-    "summary": "Deferring Culligan $307.70, Lowes $126.00, Home Depot $100.00, TJX Rewards $36.00, Netflix $21.31, NJ Total Select 2of4 $517.50, Loew & Patel braces $400.00 before 27 Jan frees $1,508.51 and covers the $1,190.82 shortfall.",
-    "shortfall": "1190.82",
-    "problem_day": "2027-01-27",
-    "candidates": [
-      {
-        "name": "Culligan",
-        "amount": "307.70",
-        "date": "2027-01-04",
-        "tier": 5
-      },
-      {
-        "name": "Lowes",
-        "amount": "126.00",
-        "date": "2027-01-18",
-        "tier": 5
-      },
-      {
-        "name": "Home Depot",
-        "amount": "100.00",
-        "date": "2027-01-14",
-        "tier": 5
-      },
-      {
-        "name": "TJX Rewards",
-        "amount": "36.00",
-        "date": "2027-01-04",
-        "tier": 5
-      },
-      {
-        "name": "Netflix",
-        "amount": "21.31",
-        "date": "2027-01-23",
-        "tier": 5
-      },
-      {
-        "name": "NJ Total Select 2of4",
-        "amount": "517.50",
-        "date": "2027-01-12",
-        "tier": 4
-      },
-      {
-        "name": "Loew & Patel braces",
-        "amount": "400.00",
-        "date": "2027-01-15",
-        "tier": 4
-      }
-    ],
+    "summary": "No shortfall to solve.",
+    "shortfall": "0.00",
+    "problem_day": null,
+    "candidates": [],
     "covered": true
   },
   "deferral_window": [
-    {
-      "id": "mortgage",
-      "name": "Mortgage",
-      "date": "2026-12-28",
-      "amount": "1801.62",
-      "tier": 1,
-      "deferrable": false,
-      "secured": true,
-      "deferred": false,
-      "in_week": true
-    },
     {
       "id": "xfinity-mobile",
       "name": "Xfinity Mobile",
@@ -821,20 +729,6 @@
   "lookahead_days": 14,
   "bills": [
     {
-      "id": "mortgage",
-      "name": "Mortgage",
-      "amount": "1801.62",
-      "due_day": null,
-      "frequency": "biweekly",
-      "next_date": "2026-12-28",
-      "tier": 1,
-      "active": true,
-      "variable": false,
-      "needs_review": true,
-      "source": "statement",
-      "note": "CORRECTED from semimonthly to biweekly. 15 consecutive payments 12/15/2025-06/29/2026 are exactly 14 days apart. Semimonthly modelled 24/yr; biweekly is 26/yr, a $3,603.24/yr difference. Extra same-week entries in the statements are failed-payment retries, not additional payments."
-    },
-    {
       "id": "affirm",
       "name": "Affirm",
       "amount": "73.07",
@@ -987,6 +881,20 @@
       "needs_review": false,
       "source": "statement",
       "note": "Seasonal profile from 19 statements, month-of-year maximum. Ranges $54.03 in August to $550.83 in March - a single figure was wrong eleven months a year. A flat $180.61 over-forecast summer by roughly $125/month."
+    },
+    {
+      "id": "mortgage",
+      "name": "Mortgage",
+      "amount": "1801.62",
+      "due_day": null,
+      "frequency": "biweekly",
+      "next_date": "2027-01-11",
+      "tier": 1,
+      "active": true,
+      "variable": false,
+      "needs_review": true,
+      "source": "statement",
+      "note": "CORRECTED from semimonthly to biweekly. 15 consecutive payments 12/15/2025-06/29/2026 are exactly 14 days apart. Semimonthly modelled 24/yr; biweekly is 26/yr, a $3,603.24/yr difference. Extra same-week entries in the statements are failed-payment retries, not additional payments."
     },
     {
       "id": "tmobile-lia",

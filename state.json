@@ -83,40 +83,7 @@
       "date": "2026-09-11"
     }
   ],
-  "risks": {
-    "negative_balance:2027-01-27": {
-      "type": "negative_balance",
-      "severity": "critical",
-      "amount": "1190.82",
-      "when": "2027-01-27",
-      "first_seen": "2026-12-28T16:18:44.226960-05:00",
-      "last_seen": "2026-12-28T22:18:24.933251-05:00"
-    },
-    "secured_payment:mortgage:2027-02-22": {
-      "type": "secured_payment",
-      "severity": "critical",
-      "amount": "1.25",
-      "when": "2027-02-22",
-      "first_seen": "2026-12-28T16:18:44.226960-05:00",
-      "last_seen": "2026-12-28T22:18:24.933251-05:00"
-    },
-    "secured_payment:car-payment:2027-02-24": {
-      "type": "secured_payment",
-      "severity": "critical",
-      "amount": "742.65",
-      "when": "2027-02-24",
-      "first_seen": "2026-12-27T12:14:53.805054-05:00",
-      "last_seen": "2026-12-28T22:18:24.933251-05:00"
-    },
-    "large_payment:mortgage:2027-02-22": {
-      "type": "large_payment",
-      "severity": "high",
-      "amount": "1.25",
-      "when": "2027-02-22",
-      "first_seen": "2026-12-28T16:18:44.226960-05:00",
-      "last_seen": "2026-12-28T22:18:24.933251-05:00"
-    }
-  },
+  "risks": {},
   "last_daily_sent": "2026-08-31T14:19:49.288583-04:00",
   "_migrated_from": {
     "last_run_iso": "2026-08-10T14:34:07.133815-04:00",
