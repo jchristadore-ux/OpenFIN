@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T20:26:16.913353-05:00",
-  "today": "2026-12-30",
+  "generated_at": "2026-12-31T13:21:22.060772-05:00",
+  "today": "2026-12-31",
   "balance": "3598.18",
   "balance_is_fresh": false,
   "balance_entered_at": null,
@@ -21,15 +21,15 @@
       ],
       [
         "Income over the next 30 days",
-        "9390.78"
+        "13217.17"
       ],
       [
         "Bills over the next 30 days",
-        "-11077.92"
+        "-11239.81"
       ],
       [
-        "Where that ends up, 28 Jan",
-        "1911.04"
+        "Where that ends up, 29 Jan",
+        "5575.54"
       ],
       [
         "Lowest point along the way, 27 Jan",
@@ -42,13 +42,13 @@
     ],
     "headroom": "1911.04",
     "headroom_day": "2027-01-27",
-    "per_day": "63.70",
+    "per_day": "65.90",
     "per_day_day": "2027-01-28",
     "window_days": 30,
-    "window_end": "2027-01-28",
+    "window_end": "2027-01-29",
     "components": {
       "balance": "3598.18",
-      "window_end": "2027-01-28"
+      "window_end": "2027-01-29"
     }
   },
   "today_bills": [],
@@ -168,10 +168,6 @@
     }
   ],
   "curve": [
-    {
-      "date": "2026-12-30",
-      "closing": "3598.18"
-    },
     {
       "date": "2026-12-31",
       "closing": "3598.18"
@@ -407,6 +403,10 @@
     {
       "date": "2027-02-27",
       "closing": "4514.30"
+    },
+    {
+      "date": "2027-02-28",
+      "closing": "3942.55"
     }
   ],
   "risks": [],
