@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-31T20:44:13.283585-05:00",
-  "today": "2026-12-31",
+  "generated_at": "2027-01-01T13:40:58.544277-05:00",
+  "today": "2027-01-01",
   "balance": "3598.18",
   "balance_is_fresh": false,
   "balance_entered_at": null,
-  "end_of_day": "3598.18",
+  "end_of_day": "7424.57",
   "end_of_week": "6835.15",
-  "end_of_month": "3598.18",
+  "end_of_month": "5165.68",
   "week_end": "2027-01-03",
   "minimum_balance": "772.69",
   "minimum_date": "2027-02-24",
@@ -28,7 +28,7 @@
         "-11239.81"
       ],
       [
-        "Where that ends up, 29 Jan",
+        "Where that ends up, 30 Jan",
         "5575.54"
       ],
       [
@@ -42,17 +42,26 @@
     ],
     "headroom": "1911.04",
     "headroom_day": "2027-01-27",
-    "per_day": "65.90",
+    "per_day": "68.25",
     "per_day_day": "2027-01-28",
     "window_days": 30,
-    "window_end": "2027-01-29",
+    "window_end": "2027-01-30",
     "components": {
       "balance": "3598.18",
-      "window_end": "2027-01-29"
+      "window_end": "2027-01-30"
     }
   },
   "today_bills": [],
-  "today_income": [],
+  "today_income": [
+    {
+      "name": "Leslie payroll",
+      "amount": "2957.39"
+    },
+    {
+      "name": "NJ unemployment",
+      "amount": "869.00"
+    }
+  ],
   "this_week": [
     {
       "date": "2027-01-01",
@@ -168,10 +177,6 @@
     }
   ],
   "curve": [
-    {
-      "date": "2026-12-31",
-      "closing": "3598.18"
-    },
     {
       "date": "2027-01-01",
       "closing": "7424.57"
@@ -406,6 +411,10 @@
     },
     {
       "date": "2027-02-28",
+      "closing": "3942.55"
+    },
+    {
+      "date": "2027-03-01",
       "closing": "3942.55"
     }
   ],
